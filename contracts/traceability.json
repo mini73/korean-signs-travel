@@ -1,0 +1,1646 @@
+{
+  "srsVersion": "0.1.7",
+  "note": "D01 mapping only; no native acceptance executed",
+  "requirements": [
+    {
+      "id": "L-01",
+      "screens": [
+        "Home",
+        "Learn",
+        "Settings"
+      ],
+      "tests": [
+        "AT-01",
+        "AT-18"
+      ],
+      "scope": "실제 사진·공개 전 뜻/암시 숨김",
+      "decision": "확정, 실제 자산 G-07",
+      "work": "D04/D11/D16~17"
+    },
+    {
+      "id": "L-02",
+      "screens": [
+        "Home",
+        "Learn",
+        "Settings"
+      ],
+      "tests": [
+        "AT-01"
+      ],
+      "scope": "공개 후 평가·확대/중복 입력 차단",
+      "decision": "확정",
+      "work": "D13/D16"
+    },
+    {
+      "id": "L-03",
+      "screens": [
+        "Home",
+        "Learn",
+        "Settings"
+      ],
+      "tests": [
+        "AT-02"
+      ],
+      "scope": "최신 Undo·공개 복원·만료",
+      "decision": "유지 요구",
+      "work": "D14/D19"
+    },
+    {
+      "id": "L-04",
+      "screens": [
+        "Home",
+        "Learn",
+        "Settings"
+      ],
+      "tests": [
+        "AT-02"
+      ],
+      "scope": "복습/신규·실제 집계·방문과 분리",
+      "decision": "확정, 수치 이번 채택",
+      "work": "D12/D18"
+    },
+    {
+      "id": "L-05",
+      "screens": [
+        "Home",
+        "Learn",
+        "Settings"
+      ],
+      "tests": [
+        "AT-02",
+        "AT-22"
+      ],
+      "scope": "언어 독립 진도·번역 누락 제외",
+      "decision": "확정",
+      "work": "D19/D101~104"
+    },
+    {
+      "id": "L-06",
+      "screens": [
+        "Home",
+        "Learn",
+        "Settings"
+      ],
+      "tests": [
+        "AT-18",
+        "AT-22"
+      ],
+      "scope": "확대·홈·설정·오류 신고",
+      "decision": "기능 확정, 전송 방식 G-07",
+      "work": "D17~19/D96"
+    },
+    {
+      "id": "L-07",
+      "screens": [
+        "Home",
+        "Learn",
+        "Settings"
+      ],
+      "tests": [
+        "AT-01",
+        "AT-15",
+        "AT-28"
+      ],
+      "scope": "로컬 원자 저장·실패/재시작/초기화",
+      "decision": "확정",
+      "work": "D06~07/D13~15"
+    },
+    {
+      "id": "Q-01",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03"
+      ],
+      "scope": "독립 범위·학습된 ID·문항 수",
+      "decision": "확정",
+      "work": "D21~22"
+    },
+    {
+      "id": "Q-02",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03",
+        "AT-19"
+      ],
+      "scope": "독립 범위·학습된 ID·문항 수",
+      "decision": "확정",
+      "work": "D21~22"
+    },
+    {
+      "id": "Q-03",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03"
+      ],
+      "scope": "독립 범위·학습된 ID·문항 수",
+      "decision": "확정",
+      "work": "D21~22"
+    },
+    {
+      "id": "Q-04",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03"
+      ],
+      "scope": "판정 횟수·힌트·시작 시 무작위 고정",
+      "decision": "확정",
+      "work": "D22~24"
+    },
+    {
+      "id": "Q-05",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03"
+      ],
+      "scope": "판정 횟수·힌트·시작 시 무작위 고정",
+      "decision": "확정",
+      "work": "D22~24"
+    },
+    {
+      "id": "Q-06",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03",
+        "AT-18"
+      ],
+      "scope": "선택/확대 분리·퀴즈만 집중 효과",
+      "decision": "확정",
+      "work": "D25"
+    },
+    {
+      "id": "Q-07",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03",
+        "AT-18"
+      ],
+      "scope": "선택/확대 분리·퀴즈만 집중 효과",
+      "decision": "확정",
+      "work": "D25"
+    },
+    {
+      "id": "Q-08",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03"
+      ],
+      "scope": "건수 결과·최근 20회·중도 폐기",
+      "decision": "확정",
+      "work": "D26~27"
+    },
+    {
+      "id": "Q-09",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03",
+        "AT-19"
+      ],
+      "scope": "건수 결과·최근 20회·중도 폐기",
+      "decision": "확정",
+      "work": "D26~27"
+    },
+    {
+      "id": "Q-10",
+      "screens": [
+        "Quiz"
+      ],
+      "tests": [
+        "AT-03",
+        "AT-22"
+      ],
+      "scope": "검수 문항·학습 쓰기 없음",
+      "decision": "확정",
+      "work": "D04/D21/D28/D94"
+    },
+    {
+      "id": "P-01",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-04",
+        "AT-21"
+      ],
+      "scope": "미학습 종류만 추가·시간 미정 등 입력",
+      "decision": "확정",
+      "work": "D33/D37~38"
+    },
+    {
+      "id": "P-02",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-04",
+        "AT-08"
+      ],
+      "scope": "미학습 종류만 추가·시간 미정 등 입력",
+      "decision": "확정",
+      "work": "D33/D37~38"
+    },
+    {
+      "id": "P-03",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-05"
+      ],
+      "scope": "직접 입력·실검색 후 오프라인 저장",
+      "decision": "확정, G-06",
+      "work": "D38/D86~90"
+    },
+    {
+      "id": "P-04",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-08",
+        "AT-32"
+      ],
+      "scope": "여러 날 여행 / 독립 하루 편입",
+      "decision": "묶기 확정, 독립 보관 G-08",
+      "work": "D29~30; 독립 보관은 별도 결정 후 추가"
+    },
+    {
+      "id": "P-05",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-10",
+        "AT-26"
+      ],
+      "scope": "생성/수정·계획 삭제 보존 / 이동·정렬",
+      "decision": "혼합, G-08",
+      "work": "D37/D39/D56"
+    },
+    {
+      "id": "P-06",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-09",
+        "AT-43",
+        "AT-45"
+      ],
+      "scope": "현지 시각·신규 한국 zone·기존 확인",
+      "decision": "확정",
+      "work": "D05/D29/D32/D63"
+    },
+    {
+      "id": "P-07",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-08",
+        "AT-12"
+      ],
+      "scope": "시간 미정 기록 가능 / 중복 시각 경고",
+      "decision": "확정/경고 제안",
+      "work": "D37/D52/D63"
+    },
+    {
+      "id": "P-08",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-08"
+      ],
+      "scope": "시간순/미정 입력순 / 사용자 정렬 관계",
+      "decision": "제안/미정, G-08",
+      "work": "D39/D41"
+    },
+    {
+      "id": "P-09",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-21"
+      ],
+      "scope": "학습→계획 연결, 학습 불변",
+      "decision": "확정",
+      "work": "D20/D34/D40"
+    },
+    {
+      "id": "P-10",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-42"
+      ],
+      "scope": "세 기본 날짜·초안/Continue draft",
+      "decision": "확정",
+      "work": "D31~36/D40"
+    },
+    {
+      "id": "P-11",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-43"
+      ],
+      "scope": "세 기본 날짜·초안/Continue draft",
+      "decision": "확정",
+      "work": "D31~36/D40"
+    },
+    {
+      "id": "P-12",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-44"
+      ],
+      "scope": "세 기본 날짜·초안/Continue draft",
+      "decision": "확정",
+      "work": "D31~36/D40"
+    },
+    {
+      "id": "P-13",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-46"
+      ],
+      "scope": "세 기본 날짜·초안/Continue draft",
+      "decision": "확정",
+      "work": "D31~36/D40"
+    },
+    {
+      "id": "P-14",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-47"
+      ],
+      "scope": "한국 공통/여행 현지 날짜·요청 때 확인",
+      "decision": "확정",
+      "work": "D05/D30~32/D58/D106"
+    },
+    {
+      "id": "P-15",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-48"
+      ],
+      "scope": "한국 공통/여행 현지 날짜·요청 때 확인",
+      "decision": "확정",
+      "work": "D05/D30~32/D58/D106"
+    },
+    {
+      "id": "P-16",
+      "screens": [
+        "Home",
+        "Learn",
+        "Trip"
+      ],
+      "tests": [
+        "AT-49"
+      ],
+      "scope": "한국 공통/여행 현지 날짜·요청 때 확인",
+      "decision": "확정",
+      "work": "D05/D30~32/D58/D106"
+    },
+    {
+      "id": "U-01",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-32"
+      ],
+      "scope": "하루 곡선·왼쪽 목록/오른쪽 상세·중앙 강조",
+      "decision": "확정",
+      "work": "D41~42"
+    },
+    {
+      "id": "U-02",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-06",
+        "AT-07"
+      ],
+      "scope": "하루 곡선·왼쪽 목록/오른쪽 상세·중앙 강조",
+      "decision": "확정",
+      "work": "D41~42"
+    },
+    {
+      "id": "U-03",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-07"
+      ],
+      "scope": "하루 곡선·왼쪽 목록/오른쪽 상세·중앙 강조",
+      "decision": "확정",
+      "work": "D41~42"
+    },
+    {
+      "id": "U-04",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-06"
+      ],
+      "scope": "목록 탐색과 선택 분리·초안 불변",
+      "decision": "확정",
+      "work": "D42/D46"
+    },
+    {
+      "id": "U-05",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-07"
+      ],
+      "scope": "목록 탐색과 선택 분리·초안 불변",
+      "decision": "확정",
+      "work": "D42/D46"
+    },
+    {
+      "id": "U-06",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-06",
+        "AT-37"
+      ],
+      "scope": "목록 탐색과 선택 분리·초안 불변",
+      "decision": "확정",
+      "work": "D42/D46"
+    },
+    {
+      "id": "U-07",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-32",
+        "AT-38"
+      ],
+      "scope": "캘린더/좌우/하단 날짜 탐색·날짜 UI",
+      "decision": "확정, 수치 G-11",
+      "work": "D30/D43~45"
+    },
+    {
+      "id": "U-08",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-33"
+      ],
+      "scope": "캘린더/좌우/하단 날짜 탐색·날짜 UI",
+      "decision": "확정, 수치 G-11",
+      "work": "D30/D43~45"
+    },
+    {
+      "id": "U-09",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-34"
+      ],
+      "scope": "캘린더/좌우/하단 날짜 탐색·날짜 UI",
+      "decision": "확정, 수치 G-11",
+      "work": "D30/D43~45"
+    },
+    {
+      "id": "U-10",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-35"
+      ],
+      "scope": "캘린더/좌우/하단 날짜 탐색·날짜 UI",
+      "decision": "확정, 수치 G-11",
+      "work": "D30/D43~45"
+    },
+    {
+      "id": "U-11",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-32",
+        "AT-40"
+      ],
+      "scope": "캘린더/좌우/하단 날짜 탐색·날짜 UI",
+      "decision": "확정, 수치 G-11",
+      "work": "D30/D43~45"
+    },
+    {
+      "id": "U-12",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-36",
+        "AT-37"
+      ],
+      "scope": "기록 불변·경계·접근성",
+      "decision": "확정",
+      "work": "D09/D43~49"
+    },
+    {
+      "id": "U-13",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-38"
+      ],
+      "scope": "기록 불변·경계·접근성",
+      "decision": "확정",
+      "work": "D09/D43~49"
+    },
+    {
+      "id": "U-14",
+      "screens": [
+        "Trip"
+      ],
+      "tests": [
+        "AT-40"
+      ],
+      "scope": "기록 불변·경계·접근성",
+      "decision": "확정",
+      "work": "D09/D43~49"
+    },
+    {
+      "id": "N-01",
+      "screens": [
+        "Trip",
+        "Diary"
+      ],
+      "tests": [
+        "AT-09"
+      ],
+      "scope": "방문/저녁 로컬 알림·권한",
+      "decision": "확정/파생",
+      "work": "D61~64"
+    },
+    {
+      "id": "N-02",
+      "screens": [
+        "Trip",
+        "Diary"
+      ],
+      "tests": [
+        "AT-09",
+        "AT-30"
+      ],
+      "scope": "방문/저녁 로컬 알림·권한",
+      "decision": "확정/파생",
+      "work": "D61~64"
+    },
+    {
+      "id": "N-03",
+      "screens": [
+        "Trip",
+        "Diary"
+      ],
+      "tests": [
+        "AT-09",
+        "AT-15"
+      ],
+      "scope": "방문/저녁 로컬 알림·권한",
+      "decision": "확정/파생",
+      "work": "D61~64"
+    },
+    {
+      "id": "N-04",
+      "screens": [
+        "Trip",
+        "Diary"
+      ],
+      "tests": [
+        "AT-10",
+        "AT-30"
+      ],
+      "scope": "예약 갱신·자동 방문/학습/완료 금지",
+      "decision": "파생 필수",
+      "work": "D65/D68"
+    },
+    {
+      "id": "N-05",
+      "screens": [
+        "Trip",
+        "Diary"
+      ],
+      "tests": [
+        "AT-10",
+        "AT-11"
+      ],
+      "scope": "예약 갱신·자동 방문/학습/완료 금지",
+      "decision": "파생 필수",
+      "work": "D65/D68"
+    },
+    {
+      "id": "N-06",
+      "screens": [
+        "Trip",
+        "Diary"
+      ],
+      "tests": [
+        "AT-23",
+        "AT-39"
+      ],
+      "scope": "정확한 계획/날짜 직접 진입·빈 날짜",
+      "decision": "확정",
+      "work": "D66~68"
+    },
+    {
+      "id": "N-07",
+      "screens": [
+        "Trip",
+        "Diary"
+      ],
+      "tests": [
+        "AT-23",
+        "AT-30"
+      ],
+      "scope": "정확한 계획/날짜 직접 진입·빈 날짜",
+      "decision": "확정",
+      "work": "D66~68"
+    },
+    {
+      "id": "D-01",
+      "screens": [
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-12",
+        "AT-25"
+      ],
+      "scope": "방문 일기·실제 로컬 사진·실패",
+      "decision": "확정/파생",
+      "work": "D52~55"
+    },
+    {
+      "id": "D-02",
+      "screens": [
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-12",
+        "AT-24"
+      ],
+      "scope": "방문 일기·실제 로컬 사진·실패",
+      "decision": "확정/파생",
+      "work": "D52~55"
+    },
+    {
+      "id": "D-03",
+      "screens": [
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-12",
+        "AT-13"
+      ],
+      "scope": "글/사진 조합·순서·삭제·상한",
+      "decision": "제안/미정, G-03/G-08",
+      "work": "D50/D53; 상한 임의 결정 없음"
+    },
+    {
+      "id": "DD-01",
+      "screens": [
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-24"
+      ],
+      "scope": "계획 없는 하루 일기·분리·날짜·오프라인",
+      "decision": "확정",
+      "work": "D50~51/D55/D57"
+    },
+    {
+      "id": "DD-02",
+      "screens": [
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-25"
+      ],
+      "scope": "계획 없는 하루 일기·분리·날짜·오프라인",
+      "decision": "확정",
+      "work": "D50~51/D55/D57"
+    },
+    {
+      "id": "DD-03",
+      "screens": [
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-24",
+        "AT-25"
+      ],
+      "scope": "계획 없는 하루 일기·분리·날짜·오프라인",
+      "decision": "확정",
+      "work": "D50~51/D55/D57"
+    },
+    {
+      "id": "DD-04",
+      "screens": [
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-12",
+        "AT-24"
+      ],
+      "scope": "계획 없는 하루 일기·분리·날짜·오프라인",
+      "decision": "확정",
+      "work": "D50~51/D55/D57"
+    },
+    {
+      "id": "D-04",
+      "screens": [
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-26",
+        "AT-28"
+      ],
+      "scope": "계획 삭제 후 기록·사진 보존/출처 표시",
+      "decision": "확정, 문구 G-11",
+      "work": "D56~57/D69"
+    },
+    {
+      "id": "D-05",
+      "screens": [
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-26",
+        "AT-27"
+      ],
+      "scope": "계획 삭제 후 기록·사진 보존/출처 표시",
+      "decision": "확정, 문구 G-11",
+      "work": "D56~57/D69"
+    },
+    {
+      "id": "T-01",
+      "screens": [
+        "Trip",
+        "Book"
+      ],
+      "tests": [
+        "AT-11"
+      ],
+      "scope": "마지막 날 안내·명시/조기 완료·연장·보존",
+      "decision": "확정/파생",
+      "work": "D59~60/D65"
+    },
+    {
+      "id": "T-02",
+      "screens": [
+        "Trip",
+        "Book"
+      ],
+      "tests": [
+        "AT-11"
+      ],
+      "scope": "마지막 날 안내·명시/조기 완료·연장·보존",
+      "decision": "확정/파생",
+      "work": "D59~60/D65"
+    },
+    {
+      "id": "T-03",
+      "screens": [
+        "Trip",
+        "Book"
+      ],
+      "tests": [
+        "AT-10",
+        "AT-11"
+      ],
+      "scope": "마지막 날 안내·명시/조기 완료·연장·보존",
+      "decision": "확정/파생",
+      "work": "D59~60/D65"
+    },
+    {
+      "id": "T-04",
+      "screens": [
+        "Trip",
+        "Book"
+      ],
+      "tests": [
+        "AT-11",
+        "AT-27"
+      ],
+      "scope": "완료 후 Recap / 재개·수정 정책",
+      "decision": "혼합, G-04",
+      "work": "D60/D69/D75"
+    },
+    {
+      "id": "R-01",
+      "screens": [
+        "Book",
+        "Share"
+      ],
+      "tests": [
+        "AT-13",
+        "AT-27"
+      ],
+      "scope": "오프라인 그림책·원본/Instagram·스토리/피드",
+      "decision": "확정, 출력 사양 G-09",
+      "work": "D69~73"
+    },
+    {
+      "id": "R-02",
+      "screens": [
+        "Book",
+        "Share"
+      ],
+      "tests": [
+        "AT-14"
+      ],
+      "scope": "오프라인 그림책·원본/Instagram·스토리/피드",
+      "decision": "확정, 출력 사양 G-09",
+      "work": "D69~73"
+    },
+    {
+      "id": "R-03",
+      "screens": [
+        "Book",
+        "Share"
+      ],
+      "tests": [
+        "AT-14"
+      ],
+      "scope": "오프라인 그림책·원본/Instagram·스토리/피드",
+      "decision": "확정, 출력 사양 G-09",
+      "work": "D69~73"
+    },
+    {
+      "id": "R-04",
+      "screens": [
+        "Book",
+        "Share"
+      ],
+      "tests": [
+        "AT-14"
+      ],
+      "scope": "미리보기/사용자 공유·누락/실패/원본 보호",
+      "decision": "파생/일부 제안",
+      "work": "D70/D74/D76"
+    },
+    {
+      "id": "R-05",
+      "screens": [
+        "Book",
+        "Share"
+      ],
+      "tests": [
+        "AT-13"
+      ],
+      "scope": "미리보기/사용자 공유·누락/실패/원본 보호",
+      "decision": "파생/일부 제안",
+      "work": "D70/D74/D76"
+    },
+    {
+      "id": "R-06",
+      "screens": [
+        "Book",
+        "Share"
+      ],
+      "tests": [
+        "AT-13"
+      ],
+      "scope": "미리보기/사용자 공유·누락/실패/원본 보호",
+      "decision": "파생/일부 제안",
+      "work": "D70/D74/D76"
+    },
+    {
+      "id": "R-07",
+      "screens": [
+        "Book",
+        "Share"
+      ],
+      "tests": [
+        "AT-13",
+        "AT-14"
+      ],
+      "scope": "미리보기/사용자 공유·누락/실패/원본 보호",
+      "decision": "파생/일부 제안",
+      "work": "D70/D74/D76"
+    },
+    {
+      "id": "R-08",
+      "screens": [
+        "Book",
+        "Share"
+      ],
+      "tests": [
+        "AT-27"
+      ],
+      "scope": "하루/방문/삭제 기록을 Book 원본으로",
+      "decision": "확정",
+      "work": "D69/D75/D77"
+    },
+    {
+      "id": "O-01",
+      "screens": [
+        "Home",
+        "Learn",
+        "Quiz",
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-15"
+      ],
+      "scope": "로그인 없이 로컬 핵심 흐름",
+      "decision": "확정",
+      "work": "D03~10/D108"
+    },
+    {
+      "id": "O-02",
+      "screens": [
+        "Home",
+        "Learn",
+        "Quiz",
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-15",
+        "AT-22"
+      ],
+      "scope": "검수 번들·추가 팩·실제 준비 표시",
+      "decision": "제안, G-07",
+      "work": "D04/D92"
+    },
+    {
+      "id": "O-03",
+      "screens": [
+        "Home",
+        "Learn",
+        "Quiz",
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-12",
+        "AT-15",
+        "AT-28"
+      ],
+      "scope": "사용자 미디어 보존·중단/공간 부족",
+      "decision": "파생 필수",
+      "work": "D08/D53~55/D92/D105"
+    },
+    {
+      "id": "B-01",
+      "screens": [
+        "Settings",
+        "Backup"
+      ],
+      "tests": [
+        "AT-16"
+      ],
+      "scope": "백업 내보내기·복원",
+      "decision": "확정",
+      "work": "D78~85"
+    },
+    {
+      "id": "B-02",
+      "screens": [
+        "Settings",
+        "Backup"
+      ],
+      "tests": [
+        "AT-16",
+        "AT-29",
+        "AT-45",
+        "AT-46"
+      ],
+      "scope": "두 일기·사진·출처·시간대·초안 포함",
+      "decision": "필수 확정, 기타 범위 G-05",
+      "work": "D78~79/D84"
+    },
+    {
+      "id": "B-03",
+      "screens": [
+        "Settings",
+        "Backup"
+      ],
+      "tests": [
+        "AT-16"
+      ],
+      "scope": "콘텐츠 자산 포함 완전 백업",
+      "decision": "제안/권리 확인, G-05",
+      "work": "D78/D84"
+    },
+    {
+      "id": "B-04",
+      "screens": [
+        "Settings",
+        "Backup"
+      ],
+      "tests": [
+        "AT-17"
+      ],
+      "scope": "형식/파일 검증·영향 미리보기·일괄 적용",
+      "decision": "파생 필수",
+      "work": "D80~83"
+    },
+    {
+      "id": "B-05",
+      "screens": [
+        "Settings",
+        "Backup"
+      ],
+      "tests": [
+        "AT-17"
+      ],
+      "scope": "형식/파일 검증·영향 미리보기·일괄 적용",
+      "decision": "파생 필수",
+      "work": "D80~83"
+    },
+    {
+      "id": "B-06",
+      "screens": [
+        "Settings",
+        "Backup"
+      ],
+      "tests": [
+        "AT-16",
+        "AT-17"
+      ],
+      "scope": "별도 검증 후 전체 교체·복구 사본 보존",
+      "decision": "이번 사용자 확정, SRS 후속 갱신 대상",
+      "work": "D81~84"
+    },
+    {
+      "id": "B-07",
+      "screens": [
+        "Settings",
+        "Backup"
+      ],
+      "tests": [
+        "AT-09",
+        "AT-30"
+      ],
+      "scope": "새 기기 권한·미래 알림 재예약",
+      "decision": "파생 필수",
+      "work": "D85"
+    },
+    {
+      "id": "B-08",
+      "screens": [
+        "Settings",
+        "Backup"
+      ],
+      "tests": [
+        "AT-17"
+      ],
+      "scope": "암호화/분실/크기/호환·비밀 제외",
+      "decision": "미정/보호 필수, G-05",
+      "work": "D78/D80/D85; 암호화 추가 공수 §7"
+    },
+    {
+      "id": "B-09",
+      "screens": [
+        "Settings",
+        "Backup"
+      ],
+      "tests": [
+        "AT-29"
+      ],
+      "scope": "삭제 출처·연결 없는 방문 기록 복원",
+      "decision": "파생 필수",
+      "work": "D80/D84~85"
+    },
+    {
+      "id": "UX-01",
+      "screens": [
+        "Home",
+        "Learn",
+        "Quiz",
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-41"
+      ],
+      "scope": "저장 기록 체크≠초안/일정 완료",
+      "decision": "확정",
+      "work": "D52/D55/D58"
+    },
+    {
+      "id": "UX-02",
+      "screens": [
+        "Home",
+        "Learn",
+        "Quiz",
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-41"
+      ],
+      "scope": "긍정 정답 색·세 결과 구분",
+      "decision": "확정, 색값 G-11",
+      "work": "D24/D28"
+    },
+    {
+      "id": "UX-03",
+      "screens": [
+        "Home",
+        "Learn",
+        "Quiz",
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-18",
+        "AT-41"
+      ],
+      "scope": "중복 문구 축약·중요 안내/접근성 유지",
+      "decision": "확정",
+      "work": "D10/D57/D71/D104"
+    },
+    {
+      "id": "UX-04",
+      "screens": [
+        "Home",
+        "Learn",
+        "Quiz",
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-41",
+        "AT-50"
+      ],
+      "scope": "문구→UI 대체·원래 정보 라벨/접근성 보존",
+      "decision": "원칙 확정, 화면 표현 승인 대기",
+      "work": "v10.2 HTML; SwiftUI 승인 후"
+    },
+    {
+      "id": "UX-05",
+      "screens": [
+        "Home",
+        "Learn",
+        "Quiz",
+        "Trip",
+        "Diary",
+        "Book"
+      ],
+      "tests": [
+        "AT-51"
+      ],
+      "scope": "빈·오류·완료·취소·로딩 공통 형식",
+      "decision": "원칙 확정, 형식 승인 대기",
+      "work": "v10.2 HTML; SwiftUI 승인 후"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "AC-01",
+      "testID": "AT-01",
+      "status": "planned",
+      "scenario": "공개 전/후·중복·저장 실패",
+      "work": "D13/D16/D105"
+    },
+    {
+      "id": "AC-02",
+      "testID": "AT-02",
+      "status": "planned",
+      "scenario": "Undo·언어·복습 경계",
+      "work": "D12/D14/D19"
+    },
+    {
+      "id": "AC-03",
+      "testID": "AT-03",
+      "status": "planned",
+      "scenario": "전체/학습한×2/4·부족·20회",
+      "work": "D21~28"
+    },
+    {
+      "id": "AC-04",
+      "testID": "AT-04",
+      "status": "planned",
+      "scenario": "기록 0건·종류만 추가",
+      "work": "D33/D40"
+    },
+    {
+      "id": "AC-05",
+      "testID": "AT-05",
+      "status": "planned",
+      "scenario": "수동/실검색 저장 후 offline",
+      "work": "D38/D89~90, G-06"
+    },
+    {
+      "id": "AC-06",
+      "testID": "AT-06",
+      "status": "planned",
+      "scenario": "목록 스와이프·관성의 선택/초안 불변",
+      "work": "D42/D46/D49"
+    },
+    {
+      "id": "AC-07",
+      "testID": "AT-07",
+      "status": "planned",
+      "scenario": "C 탭/VoiceOver 명시 활성화",
+      "work": "D42/D47"
+    },
+    {
+      "id": "AC-08",
+      "testID": "AT-08",
+      "status": "planned",
+      "scenario": "여러 날·시간 미정·수정",
+      "work": "D29/D37/D39, 미정 이동/정렬은 조건부"
+    },
+    {
+      "id": "AC-09",
+      "testID": "AT-09",
+      "status": "planned",
+      "scenario": "시간대·방문/저녁·권한 거절",
+      "work": "D63~68/D106"
+    },
+    {
+      "id": "AC-10",
+      "testID": "AT-10",
+      "status": "planned",
+      "scenario": "삭제/시각 수정/조기 완료/연장",
+      "work": "D56/D59~60/D65"
+    },
+    {
+      "id": "AC-11",
+      "testID": "AT-11",
+      "status": "planned",
+      "scenario": "마지막 날/경과·사용자 완료",
+      "work": "D59~60"
+    },
+    {
+      "id": "AC-12",
+      "testID": "AT-12",
+      "status": "planned",
+      "scenario": "실제 사진·오프라인·공간 부족·restart",
+      "work": "D53~55/D105/D108"
+    },
+    {
+      "id": "AC-13",
+      "testID": "AT-13",
+      "status": "planned",
+      "scenario": "긴 글/여러 사진/무사진 Book",
+      "work": "D70/D76~77"
+    },
+    {
+      "id": "AC-14",
+      "testID": "AT-14",
+      "status": "planned",
+      "scenario": "디자인별 출력·공유 취소",
+      "work": "D72~74/D108, G-09"
+    },
+    {
+      "id": "AC-15",
+      "testID": "AT-15",
+      "status": "planned",
+      "scenario": "핵심 offline cold start",
+      "work": "D92/D108"
+    },
+    {
+      "id": "AC-16",
+      "testID": "AT-16",
+      "status": "planned",
+      "scenario": "내보내기→별도 저장소 복원",
+      "work": "D79/D84"
+    },
+    {
+      "id": "AC-17",
+      "testID": "AT-17",
+      "status": "planned",
+      "scenario": "손상/버전/ID/공간/취소",
+      "work": "D80~83/D85"
+    },
+    {
+      "id": "AC-18",
+      "testID": "AT-18",
+      "status": "planned",
+      "scenario": "큰 글자/VoiceOver/긴 번역",
+      "work": "D17/D28/D47/D77/D104"
+    },
+    {
+      "id": "AC-19",
+      "testID": "AT-19",
+      "status": "policy-pending",
+      "scenario": "학습 초기화·여행 삭제·퀴즈 경계",
+      "work": "D15/D26/D105. 여행 전체 삭제는 G-08 미정으로 해당 부분 보류"
+    },
+    {
+      "id": "AC-20",
+      "testID": "AT-20",
+      "status": "planned",
+      "scenario": "실제 iPhone 설치·오프라인 시연/영상 증거",
+      "work": "D02/D108/D110. 실기기 없으면 미검증"
+    },
+    {
+      "id": "AC-21",
+      "testID": "AT-21",
+      "status": "planned",
+      "scenario": "학습→계획→저장·취소/복귀",
+      "work": "D20/D34/D40/D110"
+    },
+    {
+      "id": "AC-22",
+      "testID": "AT-22",
+      "status": "planned",
+      "scenario": "4로케일/후보·누락·원문/발음",
+      "work": "D04/D19/D98~104"
+    },
+    {
+      "id": "AC-23",
+      "testID": "AT-23",
+      "status": "planned",
+      "scenario": "알림 직접 진입·늦게 탭·대상 없음·초안",
+      "work": "D66~68"
+    },
+    {
+      "id": "AC-24",
+      "testID": "AT-24",
+      "status": "planned",
+      "scenario": "계획 없는 날짜 하루 일기/사진",
+      "work": "D51/D53/D55/D108"
+    },
+    {
+      "id": "AC-25",
+      "testID": "AT-25",
+      "status": "planned",
+      "scenario": "같은 날 두 일기 독립 수정",
+      "work": "D50~52/D57"
+    },
+    {
+      "id": "AC-26",
+      "testID": "AT-26",
+      "status": "planned",
+      "scenario": "계획 삭제 후 재시작·기록/사진 보존",
+      "work": "D56~57"
+    },
+    {
+      "id": "AC-27",
+      "testID": "AT-27",
+      "status": "planned",
+      "scenario": "계획 0건/삭제 기록 Book·갱신",
+      "work": "D69/D75/D77, G-04"
+    },
+    {
+      "id": "AC-28",
+      "testID": "AT-28",
+      "status": "planned",
+      "scenario": "삭제/일기 저장 실패·재시도",
+      "work": "D55~56/D105"
+    },
+    {
+      "id": "AC-29",
+      "testID": "AT-29",
+      "status": "planned",
+      "scenario": "두 일기/삭제 출처/사진 복원",
+      "work": "D80/D84~85"
+    },
+    {
+      "id": "AC-30",
+      "testID": "AT-30",
+      "status": "planned",
+      "scenario": "빈 날짜 저녁·삭제 계획 과거 알림",
+      "work": "D64~68"
+    },
+    {
+      "id": "AC-31",
+      "testID": "AT-31",
+      "status": "html-only",
+      "scenario": "v3 사본 변환·반복·실패 원본 불변",
+      "work": "D100/D107에서 기존 HTML 증거 추적; native 자동 이관은 미승인. 필요시 별도 요청"
+    },
+    {
+      "id": "AC-32",
+      "testID": "AT-32",
+      "status": "planned",
+      "scenario": "캘린더→선택 하루·다일 데이터 유지",
+      "work": "D30/D41"
+    },
+    {
+      "id": "AC-33",
+      "testID": "AT-33",
+      "status": "planned",
+      "scenario": "좌/우 vs 세로 스크롤",
+      "work": "D43/D49"
+    },
+    {
+      "id": "AC-34",
+      "testID": "AT-34",
+      "status": "planned",
+      "scenario": "하단 추가 끌기·취소·연속 조작",
+      "work": "D44~45/D48~49"
+    },
+    {
+      "id": "AC-35",
+      "testID": "AT-35",
+      "status": "planned",
+      "scenario": "분할 목록 vs 상단 날짜 이동",
+      "work": "D42~43/D46"
+    },
+    {
+      "id": "AC-36",
+      "testID": "AT-36",
+      "status": "planned",
+      "scenario": "날짜 탐색 전후 모든 기록·알림 불변",
+      "work": "D49/D106"
+    },
+    {
+      "id": "AC-37",
+      "testID": "AT-37",
+      "status": "planned",
+      "scenario": "초안 중 이동/캘린더/알림",
+      "work": "D36/D54~55/D67"
+    },
+    {
+      "id": "AC-38",
+      "testID": "AT-38",
+      "status": "planned",
+      "scenario": "경계·하루 여행·빈/짧은 일정",
+      "work": "D43~44/D51"
+    },
+    {
+      "id": "AC-39",
+      "testID": "AT-39",
+      "status": "planned",
+      "scenario": "다른 여행/날짜 알림·늦은/삭제 대상",
+      "work": "D66~68"
+    },
+    {
+      "id": "AC-40",
+      "testID": "AT-40",
+      "status": "planned",
+      "scenario": "제스처 대체·접근성·모션 감소",
+      "work": "D47/D104"
+    },
+    {
+      "id": "AC-41",
+      "testID": "AT-41",
+      "status": "planned",
+      "scenario": "기록 체크·퀴즈 색·필수 문구",
+      "work": "D24/D55/D58/D104"
+    },
+    {
+      "id": "AC-42",
+      "testID": "AT-42",
+      "status": "planned",
+      "scenario": "Trip/명시 날짜·여행 없음",
+      "work": "D29/D33/D40"
+    },
+    {
+      "id": "AC-43",
+      "testID": "AT-43",
+      "status": "planned",
+      "scenario": "Learn 오늘·자정·시간대·DST",
+      "work": "D05/D31/D34/D106"
+    },
+    {
+      "id": "AC-44",
+      "testID": "AT-44",
+      "status": "planned",
+      "scenario": "대상 여행 변경·범위/미확인",
+      "work": "D35/D40"
+    },
+    {
+      "id": "AC-45",
+      "testID": "AT-45",
+      "status": "planned",
+      "scenario": "zone 확인 실패·재시도·restart·백업",
+      "work": "D32/D84/D106"
+    },
+    {
+      "id": "AC-46",
+      "testID": "AT-46",
+      "status": "planned",
+      "scenario": "Continue draft·원래 날짜/입력/기록 보호",
+      "work": "D36/D40/D55"
+    },
+    {
+      "id": "AC-47",
+      "testID": "AT-47",
+      "status": "planned",
+      "scenario": "한국 공통 오늘·캘린더/신규 초기 날짜",
+      "work": "D05/D30/D106"
+    },
+    {
+      "id": "AC-48",
+      "testID": "AT-48",
+      "status": "planned",
+      "scenario": "개별 여행 오늘·기간 밖 진입 규칙",
+      "work": "D31/D58/D106"
+    },
+    {
+      "id": "AC-49",
+      "testID": "AT-49",
+      "status": "planned",
+      "scenario": "열람은 확인 없음·오늘 요청 후 대상 보존",
+      "work": "D32/D54/D58/D106"
+    },
+    {
+      "id": "AC-50",
+      "testID": "AT-50",
+      "status": "html-only",
+      "scenario": "문구→UI 정보 보존·대비·44pt·조작 수",
+      "work": "v10.2 HTML 시안"
+    },
+    {
+      "id": "AC-51",
+      "testID": "AT-51",
+      "status": "policy-pending",
+      "scenario": "빈·실패·완료·취소 형식·입력 보존",
+      "work": "v10.2 HTML 시안; 형식 승인 대기"
+    }
+  ]
+}

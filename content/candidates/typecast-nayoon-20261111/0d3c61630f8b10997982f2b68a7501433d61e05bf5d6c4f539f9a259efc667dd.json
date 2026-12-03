@@ -1,0 +1,37 @@
+{
+  "key": "0d3c61630f8b10997982f2b68a7501433d61e05bf5d6c4f539f9a259efc667dd",
+  "request": {
+    "text": "진입금지",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "commons-26887975",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "0d3c61630f8b10997982f2b68a7501433d61e05bf5d6c4f539f9a259efc667dd.wav",
+  "sha256": "3d1e75c290f76699b2ca991b2eb6f030a908c7d8458f6aa0bb743a4216b42597",
+  "bytes": 101474,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1.15,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

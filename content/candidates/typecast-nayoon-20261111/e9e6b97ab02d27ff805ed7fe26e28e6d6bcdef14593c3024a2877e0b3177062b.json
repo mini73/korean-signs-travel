@@ -1,0 +1,37 @@
+{
+  "key": "e9e6b97ab02d27ff805ed7fe26e28e6d6bcdef14593c3024a2877e0b3177062b",
+  "request": {
+    "text": "화장실",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "sign-06",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "e9e6b97ab02d27ff805ed7fe26e28e6d6bcdef14593c3024a2877e0b3177062b.wav",
+  "sha256": "341f3dbb56f6facbb1460a496e1799b45f7a1a0077b060cb5ae6a3c86c87e252",
+  "bytes": 88244,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

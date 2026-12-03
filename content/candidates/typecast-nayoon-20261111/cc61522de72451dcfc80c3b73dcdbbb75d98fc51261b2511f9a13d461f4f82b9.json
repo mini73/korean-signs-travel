@@ -1,0 +1,37 @@
+{
+  "key": "cc61522de72451dcfc80c3b73dcdbbb75d98fc51261b2511f9a13d461f4f82b9",
+  "request": {
+    "text": "주정차금지",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "commons-29738613",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "cc61522de72451dcfc80c3b73dcdbbb75d98fc51261b2511f9a13d461f4f82b9.wav",
+  "sha256": "a800bd1b1d1e248cc37221fe389121feb5243204973fcf0174d1f87b7dcc5d24",
+  "bytes": 145574,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1.65,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

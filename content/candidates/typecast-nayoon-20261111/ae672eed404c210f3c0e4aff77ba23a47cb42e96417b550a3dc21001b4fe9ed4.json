@@ -1,0 +1,37 @@
+{
+  "key": "ae672eed404c210f3c0e4aff77ba23a47cb42e96417b550a3dc21001b4fe9ed4",
+  "request": {
+    "text": "병원",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "sign-05",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "ae672eed404c210f3c0e4aff77ba23a47cb42e96417b550a3dc21001b4fe9ed4.wav",
+  "sha256": "3c152eab7935ccca216a74773012bf80ca79e5ebb318484f7d978f88d73f9c19",
+  "bytes": 70604,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 0.8,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

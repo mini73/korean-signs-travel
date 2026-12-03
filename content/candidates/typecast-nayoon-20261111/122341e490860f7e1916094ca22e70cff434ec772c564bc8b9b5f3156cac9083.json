@@ -1,0 +1,37 @@
+{
+  "key": "122341e490860f7e1916094ca22e70cff434ec772c564bc8b9b5f3156cac9083",
+  "request": {
+    "text": "빨래방",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "sign-08",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "122341e490860f7e1916094ca22e70cff434ec772c564bc8b9b5f3156cac9083.wav",
+  "sha256": "51ead98bf3acad12fa34540820025ec72686a9f7c0889e7f003dd5d69c246d6d",
+  "bytes": 110294,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1.25,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

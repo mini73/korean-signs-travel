@@ -1,0 +1,31 @@
+{
+  "derivative" : "commons-156293371.jpg",
+  "height" : 1080,
+  "humanReviewed" : false,
+  "id" : "commons-156293371",
+  "observations" : [
+    {
+      "box" : {
+        "height" : 0.4584265391031902,
+        "width" : 1.0567360206886576,
+        "x" : -0.02990713117033621,
+        "y" : 0.31594583382166719
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "무 한사국립공은"
+    },
+    {
+      "box" : {
+        "height" : 0.4531466166178385,
+        "width" : 0.95716349283854152,
+        "x" : 0.016034370152403481,
+        "y" : 0.4576700455143905
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "BUKHANSAW NATIONAL PARR"
+    }
+  ],
+  "ocrEngine" : "Apple Vision accurate ko-KR\/en-US; no language correction",
+  "original" : "\/Users\/imgyeongmin\/ai work\/korean-signs-travel\/content\/candidates\/commons-expansion-20261110\/originals\/commons-156293371.jpg",
+  "width" : 1080
+}

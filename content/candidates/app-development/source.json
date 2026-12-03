@@ -1,0 +1,10 @@
+{
+  "legacySource": {
+    "path": "/Users/imgyeongmin/ai work/korean-signs/content/signs.json",
+    "sha256": "e7a22d257305ca185f18b48847cccfbb44dcc5054c0e4ee37e067225be4571ff",
+    "note": "Candidate copy. No original changed; no reviewed status inferred."
+  },
+  "expansionCatalog": "../commons-expansion-20261110/catalog.json",
+  "selection": "../commons-expansion-20261110/selection.json",
+  "formalApproval": false
+}

@@ -1,0 +1,37 @@
+{
+  "key": "7ce7b7b77613709ee0951b72bfe78487c3f9d78aaab9196ac7c5b8a7bc568013",
+  "request": {
+    "text": "흡연금지",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "commons-27000646",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "7ce7b7b77613709ee0951b72bfe78487c3f9d78aaab9196ac7c5b8a7bc568013.wav",
+  "sha256": "e6ab8370803c18c94b823f0df46537b7308bad0b890711e35f9d6238deff4163",
+  "bytes": 132344,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1.5,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

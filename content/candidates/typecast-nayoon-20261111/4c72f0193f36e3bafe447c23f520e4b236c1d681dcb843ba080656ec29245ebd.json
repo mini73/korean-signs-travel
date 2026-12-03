@@ -1,0 +1,37 @@
+{
+  "key": "4c72f0193f36e3bafe447c23f520e4b236c1d681dcb843ba080656ec29245ebd",
+  "request": {
+    "text": "약국",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "sign-01",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "4c72f0193f36e3bafe447c23f520e4b236c1d681dcb843ba080656ec29245ebd.wav",
+  "sha256": "cdbdb7d80c68ffdb2afe101672102c0433b21c6f91e63e0f70a128e7fba9861a",
+  "bytes": 79424,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 0.9,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

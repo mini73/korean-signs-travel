@@ -1,0 +1,636 @@
+{
+  "policy": "source-level grouping only; original entries and stable IDs retained; no download or human approval",
+  "legacyPhotoFiles": 9,
+  "selectionEntries": 40,
+  "selectionBinaryFilesIncluded": 0,
+  "uniqueSourceGroups": 46,
+  "duplicateSources": [
+    {
+      "source": "commons.wikimedia.org/wiki/File:SK_南韓_Korea_tour_明洞_Myeong-dong_July-2013_shop_signs.JPG",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-04",
+          "sha256": "3f9923a0a6268e114041d53a668eafeb919bbff0d6a4b378e38539350f16f69e",
+          "file": "photos/sign-04.jpg"
+        },
+        {
+          "set": "selection_40",
+          "id": "ks-photo-040",
+          "sha256": null,
+          "file": null,
+          "targetText": "환전"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_171606_things_places_in_south_korea_IMG_9693.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-08",
+          "sha256": "b7c3ffab70b741560bda46b4cba9a11a779dc87aa82bd9d65fdf7e88f7bb9b96",
+          "file": "photos/sign-08.jpg"
+        },
+        {
+          "set": "selection_40",
+          "id": "ks-photo-008",
+          "sha256": null,
+          "file": null,
+          "targetText": "빨래방"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_170238_things_places_in_south_korea_IMG_9650.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-09",
+          "sha256": "f2aeb396f9d62e1a7cda85bb9b6a102dc84d3e1b7fa06c7e4733273af250c6b3",
+          "file": "photos/sign-09.jpg"
+        },
+        {
+          "set": "selection_40",
+          "id": "ks-photo-017",
+          "sha256": null,
+          "file": null,
+          "targetText": "포장"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "source": "commons.wikimedia.org/wiki/File:2020-03-14_08.55.20_마스크를_구입하기_위해_구곡시장약국_앞에서_줄을_서서_기다리는_원주시민들.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-01",
+          "sha256": "c562f15429fa6f90713d7451e468d919801a506ac3099ebe4b09e1223a3fadda",
+          "file": "photos/sign-01.jpg"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:2020-03-28_11.46.35_용인휴게소_편의점.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-02",
+          "sha256": "1e735eba00423a930fad3fcae7f5cedb2c05406c597539ff17e7fe69c8551554",
+          "file": "photos/sign-02.jpg"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_172202_things_places_in_south_korea_IMG_9714.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-03",
+          "sha256": "382c36c5c42e255c7bcda5080e7ea90ed840eec87c7d0b148c2fe3588af199c6",
+          "file": "photos/sign-03.jpg"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:SK_南韓_Korea_tour_明洞_Myeong-dong_July-2013_shop_signs.JPG",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-04",
+          "sha256": "3f9923a0a6268e114041d53a668eafeb919bbff0d6a4b378e38539350f16f69e",
+          "file": "photos/sign-04.jpg"
+        },
+        {
+          "set": "selection_40",
+          "id": "ks-photo-040",
+          "sha256": null,
+          "file": null,
+          "targetText": "환전"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:Seoul_National_University_Hospital_Main_Gate_20200128.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-05",
+          "sha256": "7f8fe3094ae50e586530d058c1f0bccd20d3a2aa84360c99cfa7e2fb0f3a4b45",
+          "file": "photos/sign-05.jpg"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:화장실.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-06",
+          "sha256": "41c923bab5be89cf8a791631f038ad4e3e2c277b70c2fdcedb6e478a3f4dc2e0",
+          "file": "photos/sign-06.jpg"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:Korea-Jejudo-Citrus-01.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-07",
+          "sha256": "9e287a2ca19514b951e77055b0b871bccaca9b2d6f486bdeea2b56c7d2c52dd9",
+          "file": "photos/sign-07.jpg"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_171606_things_places_in_south_korea_IMG_9693.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-08",
+          "sha256": "b7c3ffab70b741560bda46b4cba9a11a779dc87aa82bd9d65fdf7e88f7bb9b96",
+          "file": "photos/sign-08.jpg"
+        },
+        {
+          "set": "selection_40",
+          "id": "ks-photo-008",
+          "sha256": null,
+          "file": null,
+          "targetText": "빨래방"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_170238_things_places_in_south_korea_IMG_9650.jpg",
+      "entries": [
+        {
+          "set": "legacy-nine",
+          "id": "sign-09",
+          "sha256": "f2aeb396f9d62e1a7cda85bb9b6a102dc84d3e1b7fa06c7e4733273af250c6b3",
+          "file": "photos/sign-09.jpg"
+        },
+        {
+          "set": "selection_40",
+          "id": "ks-photo-017",
+          "sha256": null,
+          "file": null,
+          "targetText": "포장"
+        }
+      ]
+    },
+    {
+      "source": "unsplash.com/photos/a-store-front-with-a-red-and-white-sign-on-it-5VluXBTXiRc",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-001",
+          "sha256": null,
+          "file": null,
+          "targetText": "약국"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_164454_things_places_in_south_korea_IMG_9607.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-002",
+          "sha256": null,
+          "file": null,
+          "targetText": "세탁소"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:2020-07-05_원주_찐이네_김밥_IMG_2537.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-003",
+          "sha256": null,
+          "file": null,
+          "targetText": "김밥"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200805_140728_things_places_in_south_korea_IMG_9029.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-004",
+          "sha256": null,
+          "file": null,
+          "targetText": "마트"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:인천학익동_우체국_간판_2024.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-005",
+          "sha256": null,
+          "file": null,
+          "targetText": "우체국"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:Yeoju_Station_Toilet_Entrance.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-006",
+          "sha256": null,
+          "file": null,
+          "targetText": "화장실"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_164810_things_places_in_south_korea_IMG_9618.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-007",
+          "sha256": null,
+          "file": null,
+          "targetText": "식당"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200805_140828_things_places_in_south_korea_IMG_9035.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-009",
+          "sha256": null,
+          "file": null,
+          "targetText": "정육점"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_170636_things_places_in_south_korea_IMG_9666.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-010",
+          "sha256": null,
+          "file": null,
+          "targetText": "서적"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:2020-07-05_things_places_in_south_korea_IMG_2265.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-011",
+          "sha256": null,
+          "file": null,
+          "targetText": "야식"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_165154_things_places_in_south_korea_IMG_9625.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-012",
+          "sha256": null,
+          "file": null,
+          "targetText": "수선"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_165504_things_places_in_south_korea_IMG_9634.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-013",
+          "sha256": null,
+          "file": null,
+          "targetText": "순대국"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_165710_things_places_in_south_korea_IMG_9638.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-014",
+          "sha256": null,
+          "file": null,
+          "targetText": "제육"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_165746_things_places_in_south_korea_IMG_9642.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-015",
+          "sha256": null,
+          "file": null,
+          "targetText": "짬뽕"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_170150_things_places_in_south_korea_IMG_9647.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-016",
+          "sha256": null,
+          "file": null,
+          "targetText": "당구장"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_170420_things_places_in_south_korea_IMG_9654.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-018",
+          "sha256": null,
+          "file": null,
+          "targetText": "코다리"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_170444_things_places_in_south_korea_IMG_9658.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-019",
+          "sha256": null,
+          "file": null,
+          "targetText": "한식요리전문점"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_170716_things_places_in_south_korea_IMG_9671.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-020",
+          "sha256": null,
+          "file": null,
+          "targetText": "무한리필"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_171550_things_places_in_south_korea_IMG_9692.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-021",
+          "sha256": null,
+          "file": null,
+          "targetText": "해장국"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_172352_things_places_in_south_korea_IMG_9719.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-022",
+          "sha256": null,
+          "file": null,
+          "targetText": "포차"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200806_172422_things_places_in_south_korea_IMG_9720.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-023",
+          "sha256": null,
+          "file": null,
+          "targetText": "중화요리"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:2020-03-26_15.32.24_pharmacy_in_Hoengseong.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-024",
+          "sha256": null,
+          "file": null,
+          "targetText": "조제실"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:부평우체국_간판.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-025",
+          "sha256": null,
+          "file": null,
+          "targetText": "우체국"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:2020-07-05_things_places_in_south_korea_IMG_2523.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-026",
+          "sha256": null,
+          "file": null,
+          "targetText": "신발세탁"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:2020-07-05_things_places_in_south_korea_IMG_2528.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-027",
+          "sha256": null,
+          "file": null,
+          "targetText": "이용원"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:2020-07-06_things_places_in_south_korea_IMG_2599.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-028",
+          "sha256": null,
+          "file": null,
+          "targetText": "순대국"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20150208금연건물_안내표지(과천고등학교).jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-029",
+          "sha256": null,
+          "file": null,
+          "targetText": "금연건물"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200805_140648_things_places_in_south_korea_IMG_9027.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-030",
+          "sha256": null,
+          "file": null,
+          "targetText": "콩국수"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200805_140814_things_places_in_south_korea_IMG_9033.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-031",
+          "sha256": null,
+          "file": null,
+          "targetText": "식당"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200805_140938_things_places_in_south_korea_IMG_9042.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-032",
+          "sha256": null,
+          "file": null,
+          "targetText": "인쇄"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200805_141108_things_places_in_south_korea_IMG_9052.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-033",
+          "sha256": null,
+          "file": null,
+          "targetText": "갈비탕"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200805_141252_things_places_in_south_korea_IMG_9068.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-034",
+          "sha256": null,
+          "file": null,
+          "targetText": "분식"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:DMZ_2582.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-035",
+          "sha256": null,
+          "file": null,
+          "targetText": "출입금지"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:Doijissal_Supermarket.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-036",
+          "sha256": null,
+          "file": null,
+          "targetText": "슈퍼"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:2020-03-28_11.46.53_용인휴게소_편의점.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-037",
+          "sha256": null,
+          "file": null,
+          "targetText": "음료"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:국립중앙도서관_내_편의점.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-038",
+          "sha256": null,
+          "file": null,
+          "targetText": "택배"
+        }
+      ]
+    },
+    {
+      "source": "commons.wikimedia.org/wiki/File:20200730_220914_things_places_in_wonju_IMG_6740.jpg",
+      "entries": [
+        {
+          "set": "selection_40",
+          "id": "ks-photo-039",
+          "sha256": null,
+          "file": null,
+          "targetText": "헤어"
+        }
+      ]
+    }
+  ],
+  "nightZIP": {
+    "name": "korean-signs-night-results-20261109.zip",
+    "userReportedCandidates": 15,
+    "userReportedAcquiredOCRPhotos": 3,
+    "access": "not attached and no ChatGPT Library ZIP download tool available",
+    "comparison": "pending actual ZIP; do not count as verified or regenerate"
+  }
+}

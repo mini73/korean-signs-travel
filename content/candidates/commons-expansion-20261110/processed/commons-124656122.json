@@ -1,0 +1,51 @@
+{
+  "derivative" : "commons-124656122.jpg",
+  "height" : 1440,
+  "humanReviewed" : false,
+  "id" : "commons-124656122",
+  "observations" : [
+    {
+      "box" : {
+        "height" : 0.028043467468685579,
+        "width" : 0.20746472676595051,
+        "x" : 0.23056996217618853,
+        "y" : 0.59280966091676912
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "VladivctgK 블라디보스톡 600"
+    },
+    {
+      "box" : {
+        "height" : 0.028836811913384275,
+        "width" : 0.12064372875072338,
+        "x" : 0.7071199964554391,
+        "y" : 0.47904089622707247
+      },
+      "confidence" : 1,
+      "text" : "Seoul 서울"
+    },
+    {
+      "box" : {
+        "height" : 0.016558243830998687,
+        "width" : 0.062818908691406161,
+        "x" : 0.8251997393450895,
+        "y" : 0.48565131140843154
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "158KmE"
+    },
+    {
+      "box" : {
+        "height" : 0.042653637462192084,
+        "width" : 0.17420815361870656,
+        "x" : 0.6937879269957401,
+        "y" : 0.82677312463273422
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "Sudney 스드 03019"
+    }
+  ],
+  "ocrEngine" : "Apple Vision accurate ko-KR\/en-US; no language correction",
+  "original" : "\/Users\/imgyeongmin\/ai work\/korean-signs-travel\/content\/candidates\/commons-expansion-20261110\/originals\/commons-124656122.jpg",
+  "width" : 1080
+}

@@ -1,0 +1,61 @@
+{
+  "derivative" : "commons-27000646.jpg",
+  "height" : 1800,
+  "humanReviewed" : false,
+  "id" : "commons-27000646",
+  "observations" : [
+    {
+      "box" : {
+        "height" : 0.020620154274834435,
+        "width" : 0.054263565628616894,
+        "x" : 3.6398611663807297e-10,
+        "y" : 0.16833333384448468
+      },
+      "confidence" : 0.5,
+      "text" : "담오흡"
+    },
+    {
+      "box" : {
+        "height" : 0.014683462248908152,
+        "width" : 0.054263565628616894,
+        "x" : 0.52131782941921867,
+        "y" : 0.050872093088726644
+      },
+      "confidence" : 0.5,
+      "text" : "안양대학교"
+    },
+    {
+      "box" : {
+        "height" : 0.010683508978949652,
+        "width" : 0.055552277741608869,
+        "x" : 0.51877975609692584,
+        "y" : 0.061053889282692397
+      },
+      "confidence" : 0.5,
+      "text" : "HANTANG UNIYERSITY"
+    },
+    {
+      "box" : {
+        "height" : 0.090555555555555611,
+        "width" : 0.29069767704716437,
+        "x" : 0.34883720789114653,
+        "y" : 0.27444444293011916
+      },
+      "confidence" : 1,
+      "text" : "출입구앞"
+    },
+    {
+      "box" : {
+        "height" : 0.11669946458604596,
+        "width" : 0.29554597077546296,
+        "x" : 0.36797308377387583,
+        "y" : 0.63679601875719893
+      },
+      "confidence" : 1,
+      "text" : "흡연금지"
+    }
+  ],
+  "ocrEngine" : "Apple Vision accurate ko-KR\/en-US; no language correction",
+  "original" : "\/Users\/imgyeongmin\/ai work\/korean-signs-travel\/content\/candidates\/commons-expansion-20261110\/originals\/commons-27000646.jpg",
+  "width" : 1350
+}

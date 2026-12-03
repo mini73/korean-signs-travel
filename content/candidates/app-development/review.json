@@ -1,0 +1,548 @@
+[
+  {
+    "signID": "sign-01",
+    "sourceVersion": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:2020-03-14_08.55.20_%EB%A7%88%EC%8A%A4%ED%81%AC%EB%A5%BC_%EA%B5%AC%EC%9E%85%ED%95%98%EA%B8%B0_%EC%9C%84%ED%95%B4_%EA%B5%AC%EA%B3%A1%EC%8B%9C%EC%9E%A5%EC%95%BD%EA%B5%AD_%EC%95%9E%EC%97%90%EC%84%9C_%EC%A4%84%EC%9D%84_%EC%84%9C%EC%84%9C_%EA%B8%B0%EB%8B%A4%EB%A6%AC%EB%8A%94_%EC%9B%90%EC%A3%BC%EC%8B%9C%EB%AF%BC%EB%93%A4.jpg",
+    "author": "Choi Kwang-mo",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoSHA256": "c562f15429fa6f90713d7451e468d919801a506ac3099ebe4b09e1223a3fadda",
+    "rightsStatus": "source-license-observed-final-clearance-pending",
+    "korean": "약국",
+    "transcription": {
+      "origin": "legacy signs.json",
+      "rawOCR": null,
+      "corrections": [],
+      "machineVisualCheck": "target phrase visible; not full shop-name transcription",
+      "humanReviewed": false
+    },
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "legacy-normalized-region-needs-review",
+    "pronunciation": {
+      "text": "약국",
+      "file": "audio/4c72f0193f36e3bafe447c23f520e4b236c1d681dcb843ba080656ec29245ebd.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false,
+    "sourcePageCheck": {
+      "date": "2026-11-10",
+      "status": "page-license-observed",
+      "fileToSourceMatch": "needs-human-check",
+      "licensingDecision": "not-approved-for-release"
+    },
+    "usageConditions": "Preserve source provenance; check depicted people, brands and third-party rights before release"
+  },
+  {
+    "signID": "sign-02",
+    "sourceVersion": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:2020-03-28_11.46.35_%EC%9A%A9%EC%9D%B8%ED%9C%B4%EA%B2%8C%EC%86%8C_%ED%8E%B8%EC%9D%98%EC%A0%90.jpg",
+    "author": "Choi Kwang-mo",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoSHA256": "1e735eba00423a930fad3fcae7f5cedb2c05406c597539ff17e7fe69c8551554",
+    "rightsStatus": "source-license-observed-final-clearance-pending",
+    "korean": "편의점",
+    "transcription": {
+      "origin": "legacy signs.json",
+      "rawOCR": null,
+      "corrections": [],
+      "machineVisualCheck": "target phrase visible; not full shop-name transcription",
+      "humanReviewed": false
+    },
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "legacy-normalized-region-needs-review",
+    "pronunciation": {
+      "text": "편의점",
+      "file": "audio/f9a07e9440ae0bd5d09f9a88e7c2e3a1613aa3c732850afefb9f4ae03f33a0a9.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false,
+    "sourcePageCheck": {
+      "date": "2026-11-10",
+      "status": "page-license-observed",
+      "fileToSourceMatch": "needs-human-check",
+      "licensingDecision": "not-approved-for-release"
+    },
+    "usageConditions": "Preserve source provenance; check depicted people, brands and third-party rights before release"
+  },
+  {
+    "signID": "sign-03",
+    "sourceVersion": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:20200806_172202_things_places_in_south_korea_IMG_9714.jpg",
+    "author": "Choi Kwang-mo",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoSHA256": "382c36c5c42e255c7bcda5080e7ea90ed840eec87c7d0b148c2fe3588af199c6",
+    "rightsStatus": "inherited-metadata-needs-verification",
+    "korean": "은행",
+    "transcription": {
+      "origin": "legacy signs.json",
+      "rawOCR": null,
+      "corrections": [],
+      "machineVisualCheck": "target phrase visible; not full shop-name transcription",
+      "humanReviewed": false
+    },
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "legacy-normalized-region-needs-review",
+    "pronunciation": {
+      "text": "은행",
+      "file": "audio/4ccbc0262d58123bf0ffe47d2033565629cf20741849dc840b864b91bf19b50d.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false,
+    "sourcePageCheck": {
+      "date": "2026-11-10",
+      "status": "fetch-unavailable",
+      "fileToSourceMatch": "needs-human-check",
+      "licensingDecision": "not-approved-for-release"
+    },
+    "usageConditions": "Preserve source provenance; check depicted people, brands and third-party rights before release"
+  },
+  {
+    "signID": "sign-04",
+    "sourceVersion": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:SK_%E5%8D%97%E9%9F%93_Korea_tour_%E6%98%8E%E6%B4%9E_Myeong-dong_July-2013_shop_signs.JPG",
+    "author": "Noulovanarderso",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoSHA256": "3f9923a0a6268e114041d53a668eafeb919bbff0d6a4b378e38539350f16f69e",
+    "rightsStatus": "source-license-observed-final-clearance-pending",
+    "korean": "환전",
+    "transcription": {
+      "origin": "legacy signs.json",
+      "rawOCR": null,
+      "corrections": [],
+      "machineVisualCheck": "target phrase visible; not full shop-name transcription",
+      "humanReviewed": false
+    },
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "legacy-normalized-region-needs-review",
+    "pronunciation": {
+      "text": "환전",
+      "file": "audio/4dd341f4d3a7e01cb2e2d73b3db8ab8964c57ea665ebaa1cd520370169ffda6f.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false,
+    "sourcePageCheck": {
+      "date": "2026-11-10",
+      "status": "page-license-observed",
+      "fileToSourceMatch": "needs-human-check",
+      "licensingDecision": "not-approved-for-release"
+    },
+    "usageConditions": "Attribution, license link, modification notice; ShareAlike on adapted image; check third-party rights"
+  },
+  {
+    "signID": "sign-05",
+    "sourceVersion": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:Seoul_National_University_Hospital_Main_Gate_20200128.jpg",
+    "author": "Thddbfk",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoSHA256": "7f8fe3094ae50e586530d058c1f0bccd20d3a2aa84360c99cfa7e2fb0f3a4b45",
+    "rightsStatus": "source-license-observed-final-clearance-pending",
+    "korean": "병원",
+    "transcription": {
+      "origin": "legacy signs.json",
+      "rawOCR": null,
+      "corrections": [],
+      "machineVisualCheck": "target phrase visible; not full shop-name transcription",
+      "humanReviewed": false
+    },
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "legacy-normalized-region-needs-review",
+    "pronunciation": {
+      "text": "병원",
+      "file": "audio/ae672eed404c210f3c0e4aff77ba23a47cb42e96417b550a3dc21001b4fe9ed4.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false,
+    "sourcePageCheck": {
+      "date": "2026-11-10",
+      "status": "page-license-observed",
+      "fileToSourceMatch": "needs-human-check",
+      "licensingDecision": "not-approved-for-release",
+      "warning": "Source page has a separate warning about depicted Korean architecture. Photograph CC BY-SA 4.0 alone does not resolve that warning; rights review required."
+    },
+    "usageConditions": "Attribution, license link, modification notice; ShareAlike on adapted image; check third-party rights"
+  },
+  {
+    "signID": "sign-06",
+    "sourceVersion": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:%ED%99%94%EC%9E%A5%EC%8B%A4.jpg",
+    "author": "sarang 사탕",
+    "license": "Public domain",
+    "licenseURL": null,
+    "photoSHA256": "41c923bab5be89cf8a791631f038ad4e3e2c277b70c2fdcedb6e478a3f4dc2e0",
+    "rightsStatus": "source-license-observed-final-clearance-pending",
+    "korean": "화장실",
+    "transcription": {
+      "origin": "legacy signs.json",
+      "rawOCR": null,
+      "corrections": [],
+      "machineVisualCheck": "target phrase visible; not full shop-name transcription",
+      "humanReviewed": false
+    },
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "legacy-normalized-region-needs-review",
+    "pronunciation": {
+      "text": "화장실",
+      "file": "audio/e9e6b97ab02d27ff805ed7fe26e28e6d6bcdef14593c3024a2877e0b3177062b.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false,
+    "sourcePageCheck": {
+      "date": "2026-11-10",
+      "status": "page-license-observed",
+      "fileToSourceMatch": "needs-human-check",
+      "licensingDecision": "not-approved-for-release"
+    },
+    "usageConditions": "Preserve source provenance; check depicted people, brands and third-party rights before release"
+  },
+  {
+    "signID": "sign-07",
+    "sourceVersion": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:Korea-Jejudo-Citrus-01.jpg",
+    "author": "karendotcom127",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+    "photoSHA256": "9e287a2ca19514b951e77055b0b871bccaca9b2d6f486bdeea2b56c7d2c52dd9",
+    "rightsStatus": "source-license-observed-final-clearance-pending",
+    "korean": "마트",
+    "transcription": {
+      "origin": "legacy signs.json",
+      "rawOCR": null,
+      "corrections": [],
+      "machineVisualCheck": "target phrase visible; not full shop-name transcription",
+      "humanReviewed": false
+    },
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "legacy-normalized-region-needs-review",
+    "pronunciation": {
+      "text": "마트",
+      "file": "audio/06c13c295970b3a6f38aa61b089c996b5ce1a787a38839bfdcde8bbff5d2169c.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false,
+    "sourcePageCheck": {
+      "date": "2026-11-10",
+      "status": "page-license-observed",
+      "fileToSourceMatch": "needs-human-check",
+      "licensingDecision": "not-approved-for-release"
+    },
+    "usageConditions": "Attribution, license link, modification notice; check third-party rights"
+  },
+  {
+    "signID": "sign-08",
+    "sourceVersion": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:20200806_171606_things_places_in_south_korea_IMG_9693.jpg",
+    "author": "Choi Kwang-mo",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoSHA256": "b7c3ffab70b741560bda46b4cba9a11a779dc87aa82bd9d65fdf7e88f7bb9b96",
+    "rightsStatus": "source-license-observed-final-clearance-pending",
+    "korean": "빨래방",
+    "transcription": {
+      "origin": "legacy signs.json",
+      "rawOCR": null,
+      "corrections": [],
+      "machineVisualCheck": "target phrase visible; not full shop-name transcription",
+      "humanReviewed": false
+    },
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "legacy-normalized-region-needs-review",
+    "pronunciation": {
+      "text": "빨래방",
+      "file": "audio/122341e490860f7e1916094ca22e70cff434ec772c564bc8b9b5f3156cac9083.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false,
+    "sourcePageCheck": {
+      "date": "2026-11-10",
+      "status": "page-license-observed",
+      "fileToSourceMatch": "needs-human-check",
+      "licensingDecision": "not-approved-for-release"
+    },
+    "usageConditions": "Preserve source provenance; check depicted people, brands and third-party rights before release"
+  },
+  {
+    "signID": "sign-09",
+    "sourceVersion": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:20200806_170238_things_places_in_south_korea_IMG_9650.jpg",
+    "author": "Choi Kwang-mo",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoSHA256": "f2aeb396f9d62e1a7cda85bb9b6a102dc84d3e1b7fa06c7e4733273af250c6b3",
+    "rightsStatus": "source-license-observed-final-clearance-pending",
+    "korean": "포장",
+    "transcription": {
+      "origin": "legacy signs.json",
+      "rawOCR": null,
+      "corrections": [],
+      "machineVisualCheck": "target phrase visible; not full shop-name transcription",
+      "humanReviewed": false
+    },
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "legacy-normalized-region-needs-review",
+    "pronunciation": {
+      "text": "포장",
+      "file": "audio/4f693773b1ea1d5442e2bf50a2f5b140a1bd699c1371a4bf9c9c0fe03c4705c8.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false,
+    "sourcePageCheck": {
+      "date": "2026-11-10",
+      "status": "page-license-observed",
+      "fileToSourceMatch": "needs-human-check",
+      "licensingDecision": "not-approved-for-release"
+    },
+    "usageConditions": "Preserve source provenance; check depicted people, brands and third-party rights before release"
+  },
+  {
+    "signID": "commons-27000646",
+    "author": "myself (User:Piotrus)",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Hanyang_University_027.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Full frame resized to at most 1800 px and encoded as JPEG; no cropping. Derived image retains the source license.",
+    "sourceVersion": 1,
+    "korean": "흡연금지",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Hanyang_University_027.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "originalSHA256": "b1012057e3ff1e608cc8a779199bf1f43868e92787dde39f113cf1ccc3b66776",
+    "photoSHA256": "cc811286c6f41edef7636d9129d045a5a5c8248e50b466d7893785efd8398516",
+    "originalDimensions": [
+      2448,
+      3264
+    ],
+    "transcription": {
+      "origin": "Apple Vision accurate ko-KR + en-US",
+      "ocrEvidence": "commons-expansion-20261110/processed/commons-27000646.json",
+      "corrections": [],
+      "visualCheck": "Target readable. Background English university name does not translate target. No visible person. University branding requires final review.",
+      "humanReviewed": false
+    },
+    "rightsStatus": "license-permits-commercial-and-modification-other-rights-review-pending",
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "machine-marked-needs-human-review",
+    "pronunciation": {
+      "text": "흡연금지",
+      "file": "audio/7ce7b7b77613709ee0951b72bfe78487c3f9d78aaab9196ac7c5b8a7bc568013.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false
+  },
+  {
+    "signID": "commons-26887975",
+    "author": "myself (User:Piotrus)",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Ansan_Lake_Park_(spring_2013)_028.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Full frame resized to at most 1800 px and encoded as JPEG; no cropping. Derived image retains the source license.",
+    "sourceVersion": 1,
+    "korean": "진입금지",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/1/18/Ansan_Lake_Park_%28spring_2013%29_028.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "originalSHA256": "2e74b8d190a39de296227b3a338e6495e9e9c1d8fc7697f62fc8a58fca8a34bf",
+    "photoSHA256": "dc60d56d28981e8d208622075189121dd22ac036aa35f78d6bf9e788cd7cf745",
+    "originalDimensions": [
+      3264,
+      2448
+    ],
+    "transcription": {
+      "origin": "Apple Vision accurate ko-KR + en-US",
+      "ocrEvidence": "commons-expansion-20261110/processed/commons-26887975.json",
+      "corrections": [
+        {
+          "raw": "수영금시",
+          "visual": "수영금지",
+          "scope": "adjacent text, not learning target"
+        }
+      ],
+      "visualCheck": "Target visible when enlarged but small in full-frame thumbnail: human mobile readability review required. No English translation of target observed. Distant people are not identifiable at processed resolution.",
+      "humanReviewed": false
+    },
+    "rightsStatus": "license-permits-commercial-and-modification-other-rights-review-pending",
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "machine-marked-needs-human-review",
+    "pronunciation": {
+      "text": "진입금지",
+      "file": "audio/0d3c61630f8b10997982f2b68a7501433d61e05bf5d6c4f539f9a259efc667dd.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false
+  },
+  {
+    "signID": "commons-29738613",
+    "author": "Jytim",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Jytim1311208.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Full frame resized to at most 1800 px and encoded as JPEG; no cropping. Derived image retains the source license.",
+    "sourceVersion": 1,
+    "korean": "주정차금지",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Jytim1311208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "originalSHA256": "c97efae7aa63863beda34ad71a411135fb7dd4111353ec7f1859447d770a2963",
+    "photoSHA256": "089b43582e6e9517941c20f697ff55424561e20da9447059207a536baba581d6",
+    "originalDimensions": [
+      1656,
+      712
+    ],
+    "transcription": {
+      "origin": "Apple Vision accurate ko-KR + en-US",
+      "ocrEvidence": "commons-expansion-20261110/processed/commons-29738613.json",
+      "corrections": [
+        {
+          "raw": "주정차금",
+          "visual": "주정차금지",
+          "scope": "target final syllable visible in photo"
+        }
+      ],
+      "visualCheck": "Slightly soft original; full image reviewed. No English answer observed. Traffic pictogram supplies contextual cue, not removed. Final readability review pending.",
+      "humanReviewed": false
+    },
+    "rightsStatus": "license-permits-commercial-and-modification-other-rights-review-pending",
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "machine-marked-needs-human-review",
+    "pronunciation": {
+      "text": "주정차금지",
+      "file": "audio/cc61522de72451dcfc80c3b73dcdbbb75d98fc51261b2511f9a13d461f4f82b9.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false
+  },
+  {
+    "signID": "commons-67043692",
+    "author": "Sharon Hahn Darlin",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:A_common_and_welcome_sight_in_Asia_you_take_for_granted_after_a_while_--_a_24-hr_mini_convenience_store_around_the_corner_that_stocks_good_food_(this_was_taken_in_Incheon,_South_Korea)_(8385328272).jpg",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Full frame resized to at most 1800 px and encoded as JPEG; no cropping. Derived image retains the source license.",
+    "sourceVersion": 1,
+    "korean": "삼각김밥",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/2/29/A_common_and_welcome_sight_in_Asia_you_take_for_granted_after_a_while_--_a_24-hr_mini_convenience_store_around_the_corner_that_stocks_good_food_%28this_was_taken_in_Incheon%2C_South_Korea%29_%288385328272%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "originalSHA256": "eef35ed85f8c4c229842cf9071e141f56daffd2ad0fe8c17ae85832b8f2bc7f7",
+    "photoSHA256": "7c839cc8a451071fc1924e74025f7dd552a803e822c929ff5971a95743e7f4f2",
+    "originalDimensions": [
+      2172,
+      1629
+    ],
+    "transcription": {
+      "origin": "Apple Vision accurate ko-KR + en-US",
+      "ocrEvidence": "commons-expansion-20261110/processed/commons-67043692.json",
+      "corrections": [],
+      "visualCheck": "Target visible on shelf banner. Old prices/promotions are photographic context, not current advice. English ingredient labels do not directly translate target. Product branding and package artwork require final review.",
+      "humanReviewed": false
+    },
+    "rightsStatus": "license-permits-commercial-and-modification-other-rights-review-pending",
+    "translations": {
+      "en": "draft-needs-human-review",
+      "ja": "draft-needs-human-review",
+      "zh-Hans": "draft-needs-human-review",
+      "zh-Hant": "draft-needs-human-review"
+    },
+    "quiz": "draft-needs-human-review",
+    "focus": "machine-marked-needs-human-review",
+    "pronunciation": {
+      "text": "삼각김밥",
+      "file": "audio/071d0aa4effd4d9583db03fb74d3127954b2c553f5efbad47dc94cf67a92f368.wav",
+      "status": "generated-unreviewed"
+    },
+    "humanReviewed": false,
+    "userApproved": false,
+    "releaseReady": false
+  }
+]

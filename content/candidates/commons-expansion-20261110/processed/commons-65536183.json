@@ -1,0 +1,71 @@
+{
+  "derivative" : "commons-65536183.jpg",
+  "height" : 675,
+  "humanReviewed" : false,
+  "id" : "commons-65536183",
+  "observations" : [
+    {
+      "box" : {
+        "height" : 0.079881656804733803,
+        "width" : 0.19111111111111106,
+        "x" : 0.41777777762020202,
+        "y" : 0.32248520702797201
+      },
+      "confidence" : 1,
+      "text" : "센텀시티"
+    },
+    {
+      "box" : {
+        "height" : 0.051446649449816806,
+        "width" : 0.19668919881184899,
+        "x" : 0.41623873665022426,
+        "y" : 0.40521590115853523
+      },
+      "confidence" : 0.5,
+      "text" : "| 벡스코 • 신세계 |"
+    },
+    {
+      "box" : {
+        "height" : 0.039940828402366901,
+        "width" : 0.16666666666666669,
+        "x" : 0.4333333331196581,
+        "y" : 0.46893491092022233
+      },
+      "confidence" : 1,
+      "text" : "206 Centum City"
+    },
+    {
+      "box" : {
+        "height" : 0.033140529542279751,
+        "width" : 0.13395688374837239,
+        "x" : 0.44635119137658369,
+        "y" : 0.50881908083928407
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "1154177"
+    },
+    {
+      "box" : {
+        "height" : 0.052284415656998373,
+        "width" : 0.12597451104058166,
+        "x" : 0.73801456972502588,
+        "y" : 0.38497914335611738
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "벡스코 BEX(C0"
+    },
+    {
+      "box" : {
+        "height" : 0.035502958579881616,
+        "width" : 0.033333333333333326,
+        "x" : 0.96444444430158738,
+        "y" : 0.869822484953508
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "HK"
+    }
+  ],
+  "ocrEngine" : "Apple Vision accurate ko-KR\/en-US; no language correction",
+  "original" : "\/Users\/imgyeongmin\/ai work\/korean-signs-travel\/content\/candidates\/commons-expansion-20261110\/originals\/commons-65536183.jpg",
+  "width" : 900
+}

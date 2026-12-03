@@ -1,0 +1,31 @@
+{
+  "derivative" : "commons-31426189.jpg",
+  "height" : 683,
+  "humanReviewed" : false,
+  "id" : "commons-31426189",
+  "observations" : [
+    {
+      "box" : {
+        "height" : 0.20488616318730579,
+        "width" : 0.38290175795555115,
+        "x" : 0.34079550982104156,
+        "y" : 0.37458069128600657
+      },
+      "confidence" : 1,
+      "text" : "계단주의"
+    },
+    {
+      "box" : {
+        "height" : 0.12049856799387793,
+        "width" : 0.48503333330154419,
+        "x" : 0.35344463240727397,
+        "y" : 0.55158332722907299
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "Warning; Steps ahead 토 호를"
+    }
+  ],
+  "ocrEngine" : "Apple Vision accurate ko-KR\/en-US; no language correction",
+  "original" : "\/Users\/imgyeongmin\/ai work\/korean-signs-travel\/content\/candidates\/commons-expansion-20261110\/originals\/commons-31426189.jpg",
+  "width" : 1024
+}

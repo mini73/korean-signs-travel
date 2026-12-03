@@ -1,0 +1,37 @@
+{
+  "key": "071d0aa4effd4d9583db03fb74d3127954b2c553f5efbad47dc94cf67a92f368",
+  "request": {
+    "text": "삼각김밥",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "commons-67043692",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "071d0aa4effd4d9583db03fb74d3127954b2c553f5efbad47dc94cf67a92f368.wav",
+  "sha256": "f60dd9385da59746c20f2f5bb68f40efb105d5f54b2edbd37bd3499e5b3b4b5a",
+  "bytes": 105884,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1.2,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

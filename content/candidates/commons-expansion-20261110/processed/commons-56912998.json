@@ -1,0 +1,71 @@
+{
+  "derivative" : "commons-56912998.jpg",
+  "height" : 600,
+  "humanReviewed" : false,
+  "id" : "commons-56912998",
+  "observations" : [
+    {
+      "box" : {
+        "height" : 0.089999999999999969,
+        "width" : 0.092500000000000027,
+        "x" : 0.44749999988194444,
+        "y" : 0.15999999975000001
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "생심치구"
+    },
+    {
+      "box" : {
+        "height" : 0.030000000000000027,
+        "width" : 0.07999999999999996,
+        "x" : 0.57750000062499995,
+        "y" : 0.1633333329583333
+      },
+      "confidence" : 1,
+      "text" : "하남산단"
+    },
+    {
+      "box" : {
+        "height" : 0.016666666666666718,
+        "width" : 0.057499999999999996,
+        "x" : 0.59749999989375002,
+        "y" : 0.18999999995833328
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "a hoatrd Co!"
+    },
+    {
+      "box" : {
+        "height" : 0.033333333333333437,
+        "width" : 0.082500000000000129,
+        "x" : 0.57749999958749998,
+        "y" : 0.20999999983333328
+      },
+      "confidence" : 1,
+      "text" : "정부합동청사"
+    },
+    {
+      "box" : {
+        "height" : 0.034915564854939851,
+        "width" : 0.082851810455322306,
+        "x" : 0.67982409525089338,
+        "y" : 0.16587555058169445
+      },
+      "confidence" : 1,
+      "text" : "첨단단지"
+    },
+    {
+      "box" : {
+        "height" : 0.027655096054077122,
+        "width" : 0.095153303146362278,
+        "x" : 0.67242334829865547,
+        "y" : 0.19617245193558963
+      },
+      "confidence" : 1,
+      "text" : "서강정보대학"
+    }
+  ],
+  "ocrEngine" : "Apple Vision accurate ko-KR\/en-US; no language correction",
+  "original" : "\/Users\/imgyeongmin\/ai work\/korean-signs-travel\/content\/candidates\/commons-expansion-20261110\/originals\/commons-56912998.jpg",
+  "width" : 800
+}

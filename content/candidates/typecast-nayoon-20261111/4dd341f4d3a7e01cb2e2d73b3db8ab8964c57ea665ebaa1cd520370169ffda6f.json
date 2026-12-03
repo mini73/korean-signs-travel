@@ -1,0 +1,37 @@
+{
+  "key": "4dd341f4d3a7e01cb2e2d73b3db8ab8964c57ea665ebaa1cd520370169ffda6f",
+  "request": {
+    "text": "환전",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "sign-04",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "4dd341f4d3a7e01cb2e2d73b3db8ab8964c57ea665ebaa1cd520370169ffda6f.wav",
+  "sha256": "6a5cfdc924a6b42b650bb87db6003bbc6dd1f68c910cc3125db54909101f3397",
+  "bytes": 123524,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1.4,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

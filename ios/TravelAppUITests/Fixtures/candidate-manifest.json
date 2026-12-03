@@ -1,0 +1,2815 @@
+{
+  "schemaVersion": 1,
+  "id": "app-development-candidates",
+  "version": 2,
+  "testOnly": true,
+  "kinds": [
+    {
+      "id": "kind-pharmacy",
+      "reviewed": false,
+      "sourceVersion": 1,
+      "labels": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "Pharmacy"
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "薬局"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "药店"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "藥局"
+        }
+      ]
+    },
+    {
+      "id": "kind-store",
+      "reviewed": false,
+      "sourceVersion": 1,
+      "labels": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "Convenience store"
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "コンビニ"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "便利店"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "便利商店"
+        }
+      ]
+    },
+    {
+      "id": "kind-bank",
+      "reviewed": false,
+      "sourceVersion": 1,
+      "labels": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "Bank"
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "銀行"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "银行"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "銀行"
+        }
+      ]
+    },
+    {
+      "id": "kind-exchange",
+      "reviewed": false,
+      "sourceVersion": 1,
+      "labels": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "Currency exchange"
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "両替"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "货币兑换"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "貨幣兌換"
+        }
+      ]
+    },
+    {
+      "id": "kind-hospital",
+      "reviewed": false,
+      "sourceVersion": 1,
+      "labels": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "Hospital"
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "病院"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "医院"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "醫院"
+        }
+      ]
+    },
+    {
+      "id": "kind-toilet",
+      "reviewed": false,
+      "sourceVersion": 1,
+      "labels": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "Restroom / toilet"
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "トイレ"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "洗手间"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "洗手間"
+        }
+      ]
+    },
+    {
+      "id": "kind-cart",
+      "reviewed": false,
+      "sourceVersion": 1,
+      "labels": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "Mart / grocery store"
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "スーパー"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "超市"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "超市"
+        }
+      ]
+    },
+    {
+      "id": "kind-laundry",
+      "reviewed": false,
+      "sourceVersion": 1,
+      "labels": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "Laundromat"
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "コインランドリー"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "自助洗衣店"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "自助洗衣店"
+        }
+      ]
+    },
+    {
+      "id": "kind-food",
+      "reviewed": false,
+      "sourceVersion": 1,
+      "labels": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "Takeout / to go"
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "持ち帰り"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "外带・打包"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "text": "外帶・打包"
+        }
+      ]
+    },
+    {
+      "id": "kind-no-smoking",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "labels": [
+        {
+          "locale": "en",
+          "text": "No smoking",
+          "sourceVersion": 1,
+          "reviewed": false
+        },
+        {
+          "locale": "ja",
+          "text": "禁煙",
+          "sourceVersion": 1,
+          "reviewed": false
+        },
+        {
+          "locale": "zh-Hans",
+          "text": "禁止吸烟",
+          "sourceVersion": 1,
+          "reviewed": false
+        },
+        {
+          "locale": "zh-Hant",
+          "text": "禁止吸菸",
+          "sourceVersion": 1,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "kind-no-entry",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "labels": [
+        {
+          "locale": "en",
+          "text": "No entry",
+          "sourceVersion": 1,
+          "reviewed": false
+        },
+        {
+          "locale": "ja",
+          "text": "進入禁止",
+          "sourceVersion": 1,
+          "reviewed": false
+        },
+        {
+          "locale": "zh-Hans",
+          "text": "禁止进入",
+          "sourceVersion": 1,
+          "reviewed": false
+        },
+        {
+          "locale": "zh-Hant",
+          "text": "禁止進入",
+          "sourceVersion": 1,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "kind-no-parking",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "labels": [
+        {
+          "locale": "en",
+          "text": "No stopping or parking",
+          "sourceVersion": 1,
+          "reviewed": false
+        },
+        {
+          "locale": "ja",
+          "text": "駐停車禁止",
+          "sourceVersion": 1,
+          "reviewed": false
+        },
+        {
+          "locale": "zh-Hans",
+          "text": "禁止停车（含临时停车）",
+          "sourceVersion": 1,
+          "reviewed": false
+        },
+        {
+          "locale": "zh-Hant",
+          "text": "禁止停車（含臨時停車）",
+          "sourceVersion": 1,
+          "reviewed": false
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "sign-01",
+      "kindID": "kind-pharmacy",
+      "sourceVersion": 1,
+      "korean": "약국",
+      "reviewed": false,
+      "rightsReference": "review.json#sign-01",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/sign-01.jpg",
+        "sha256": "c562f15429fa6f90713d7451e468d919801a506ac3099ebe4b09e1223a3fadda",
+        "focus": {
+          "x": 0.383,
+          "y": 0.262,
+          "width": 0.113,
+          "height": 0.105
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Pharmacy",
+          "context": "Where you buy medicine. 구곡시장 is the shop name; 약국 tells you it’s a pharmacy. A red 약 sign often marks one too."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "薬局",
+          "context": "薬を買える場所です。「구곡시장」は店名で、「약국」が薬局を表します。赤い「약」の看板も目印です。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "药店",
+          "context": "买药的地方。“구곡시장”是店名，“약국”表示药店。红色的“약”字招牌也是标志。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "藥局",
+          "context": "買藥的地方。「구곡시장」是店名，「약국」表示藥局。紅色的「약」字招牌也是標誌。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/4c72f0193f36e3bafe447c23f520e4b236c1d681dcb843ba080656ec29245ebd.wav",
+        "sha256": "cdbdb7d80c68ffdb2afe101672102c0433b21c6f91e63e0f70a128e7fba9861a",
+        "sourceVersion": 1,
+        "text": "약국",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "sign-02",
+      "kindID": "kind-store",
+      "sourceVersion": 1,
+      "korean": "편의점",
+      "reviewed": false,
+      "rightsReference": "review.json#sign-02",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/sign-02.jpg",
+        "sha256": "1e735eba00423a930fad3fcae7f5cedb2c05406c597539ff17e7fe69c8551554",
+        "focus": {
+          "x": 0.537,
+          "y": 0.262,
+          "width": 0.192,
+          "height": 0.105
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Convenience store",
+          "context": "Snacks, drinks, and travel basics, often open 24 hours. 휴게소 means a highway rest area."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "コンビニ",
+          "context": "軽食や飲み物、旅の必需品が買え、24時間営業も多いお店です。「휴게소」は高速道路のサービスエリアです。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "便利店",
+          "context": "可以买零食、饮料和旅行日用品，很多是24小时营业。“휴게소”是高速公路服务区。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "便利商店",
+          "context": "可以買零食、飲料和旅行日用品，很多是24小時營業。「휴게소」是高速公路休息站。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/f9a07e9440ae0bd5d09f9a88e7c2e3a1613aa3c732850afefb9f4ae03f33a0a9.wav",
+        "sha256": "6b0beb6f94e150803e0e81ff874df42e297fe383fbc1d32cc6627aee047f14cd",
+        "sourceVersion": 1,
+        "text": "편의점",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "sign-03",
+      "kindID": "kind-bank",
+      "sourceVersion": 1,
+      "korean": "은행",
+      "reviewed": false,
+      "rightsReference": "review.json#sign-03",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/sign-03.jpg",
+        "sha256": "382c36c5c42e255c7bcda5080e7ea90ed840eec87c7d0b148c2fe3588af199c6",
+        "focus": {
+          "x": 0.44,
+          "y": 0.211,
+          "width": 0.255,
+          "height": 0.244
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Bank",
+          "context": "신한 is the bank’s name; 은행 means bank. 365일 means its ATM corner is open every day."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "銀行",
+          "context": "「신한」は銀行名で、「은행」が銀行を表します。「365일」はATMコーナーが毎日利用できるという意味です。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "银行",
+          "context": "“신한”是银行名称，“은행”表示银行。“365일”指自动取款区每天开放。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "銀行",
+          "context": "「신한」是銀行名稱，「은행」表示銀行。「365일」指自動提款區每天開放。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/4ccbc0262d58123bf0ffe47d2033565629cf20741849dc840b864b91bf19b50d.wav",
+        "sha256": "a02dac82ced478afedf750d096b637e4a29b77b1672db7b1fc96807151b25a87",
+        "sourceVersion": 1,
+        "text": "은행",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "sign-04",
+      "kindID": "kind-exchange",
+      "sourceVersion": 1,
+      "korean": "환전",
+      "reviewed": false,
+      "rightsReference": "review.json#sign-04",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/sign-04.jpg",
+        "sha256": "3f9923a0a6268e114041d53a668eafeb919bbff0d6a4b378e38539350f16f69e",
+        "focus": {
+          "x": 0.603,
+          "y": 0.297,
+          "width": 0.112,
+          "height": 0.12
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Currency exchange",
+          "context": "Changing money. 대사관 앞 means “in front of the embassy.” Money changers often list USD, JPY, and CNY rates."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "両替",
+          "context": "お金を両替すること。「대사관 앞」は「大使館前」という意味です。両替所ではドル・円・人民元のレートがよく表示されます。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "货币兑换",
+          "context": "指兑换外币。“대사관 앞”意思是“大使馆前”。兑换处常标出美元、日元、人民币汇率。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "貨幣兌換",
+          "context": "指兌換外幣。「대사관 앞」意思是「大使館前」。兌換處常標出美元、日圓、人民幣匯率。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/4dd341f4d3a7e01cb2e2d73b3db8ab8964c57ea665ebaa1cd520370169ffda6f.wav",
+        "sha256": "6a5cfdc924a6b42b650bb87db6003bbc6dd1f68c910cc3125db54909101f3397",
+        "sourceVersion": 1,
+        "text": "환전",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "sign-05",
+      "kindID": "kind-hospital",
+      "sourceVersion": 1,
+      "korean": "병원",
+      "reviewed": false,
+      "rightsReference": "review.json#sign-05",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/sign-05.jpg",
+        "sha256": "7f8fe3094ae50e586530d058c1f0bccd20d3a2aa84360c99cfa7e2fb0f3a4b45",
+        "focus": {
+          "x": 0.63,
+          "y": 0.537,
+          "width": 0.15,
+          "height": 0.187
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Hospital",
+          "context": "서울대학교 is Seoul National University, so this is its hospital. Smaller clinics often use 의원 instead."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "病院",
+          "context": "「서울대학교」はソウル大学校なので、ここはその病院です。小さな診療所には「의원」がよく使われます。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "医院",
+          "context": "“서울대학교”是首尔大学，这里是它的医院。小型诊所常用“의원”。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "醫院",
+          "context": "「서울대학교」是首爾大學，這裡是它的醫院。小型診所常用「의원」。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/ae672eed404c210f3c0e4aff77ba23a47cb42e96417b550a3dc21001b4fe9ed4.wav",
+        "sha256": "3c152eab7935ccca216a74773012bf80ca79e5ebb318484f7d978f88d73f9c19",
+        "sourceVersion": 1,
+        "text": "병원",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "sign-06",
+      "kindID": "kind-toilet",
+      "sourceVersion": 1,
+      "korean": "화장실",
+      "reviewed": false,
+      "rightsReference": "review.json#sign-06",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/sign-06.jpg",
+        "sha256": "41c923bab5be89cf8a791631f038ad4e3e2c277b70c2fdcedb6e478a3f4dc2e0",
+        "focus": {
+          "x": 0.014,
+          "y": 0.07,
+          "width": 0.915,
+          "height": 0.86
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Restroom / toilet",
+          "context": "You’ll see this in stations, malls, and parks. It usually comes with figures for women and men."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "トイレ",
+          "context": "駅やショッピングモール、公園で見かける言葉です。たいてい男女のマークと一緒に表示されます。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "洗手间",
+          "context": "在车站、商场和公园都能看到。通常会搭配男女图标。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "洗手間",
+          "context": "在車站、商場和公園都看得到。通常會搭配男女圖示。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/e9e6b97ab02d27ff805ed7fe26e28e6d6bcdef14593c3024a2877e0b3177062b.wav",
+        "sha256": "341f3dbb56f6facbb1460a496e1799b45f7a1a0077b060cb5ae6a3c86c87e252",
+        "sourceVersion": 1,
+        "text": "화장실",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "sign-07",
+      "kindID": "kind-cart",
+      "sourceVersion": 1,
+      "korean": "마트",
+      "reviewed": false,
+      "rightsReference": "review.json#sign-07",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/sign-07.jpg",
+        "sha256": "9e287a2ca19514b951e77055b0b871bccaca9b2d6f486bdeea2b56c7d2c52dd9",
+        "focus": {
+          "x": 0.718,
+          "y": 0.12,
+          "width": 0.158,
+          "height": 0.16
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Mart / grocery store",
+          "context": "From the English “mart.” 농협 하나로마트 is a grocery chain run by farmers’ cooperatives; this one sells Jeju tangerines."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "スーパー",
+          "context": "英語の「mart」から来た言葉です。「농협 하나로마트」は農協が運営するスーパーで、ここでは済州のみかんを売っています。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "超市",
+          "context": "来自英语“mart”。“농협 하나로마트”是农协经营的超市连锁，这家店卖济州橘子。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "超市",
+          "context": "來自英語「mart」。「농협 하나로마트」是農協經營的超市連鎖，這家店賣濟州橘子。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/06c13c295970b3a6f38aa61b089c996b5ce1a787a38839bfdcde8bbff5d2169c.wav",
+        "sha256": "5c15f5f5dba2349100d72f6ffd011ffb836e86bbb1b4b9b1e4febccdd0571e69",
+        "sourceVersion": 1,
+        "text": "마트",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "sign-08",
+      "kindID": "kind-laundry",
+      "sourceVersion": 1,
+      "korean": "빨래방",
+      "reviewed": false,
+      "rightsReference": "review.json#sign-08",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/sign-08.jpg",
+        "sha256": "b7c3ffab70b741560bda46b4cba9a11a779dc87aa82bd9d65fdf7e88f7bb9b96",
+        "focus": {
+          "x": 0.572,
+          "y": 0.275,
+          "width": 0.206,
+          "height": 0.233
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Laundromat",
+          "context": "빨래 means laundry and 방 means room. This one also cleans sneakers (운동화), shoes (구두), and bedding (이불)."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "コインランドリー",
+          "context": "「빨래」は洗濯、「방」は部屋という意味です。この店はスニーカー（운동화）、靴（구두）、布団（이불）も洗います。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "自助洗衣店",
+          "context": "“빨래”是洗衣服，“방”是房间。这家店也洗运动鞋（운동화）、皮鞋（구두）和被子（이불）。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "自助洗衣店",
+          "context": "「빨래」是洗衣服，「방」是房間。這家店也洗運動鞋（운동화）、皮鞋（구두）和被子（이불）。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/122341e490860f7e1916094ca22e70cff434ec772c564bc8b9b5f3156cac9083.wav",
+        "sha256": "51ead98bf3acad12fa34540820025ec72686a9f7c0889e7f003dd5d69c246d6d",
+        "sourceVersion": 1,
+        "text": "빨래방",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "sign-09",
+      "kindID": "kind-food",
+      "sourceVersion": 1,
+      "korean": "포장",
+      "reviewed": false,
+      "rightsReference": "review.json#sign-09",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/sign-09.jpg",
+        "sha256": "f2aeb396f9d62e1a7cda85bb9b6a102dc84d3e1b7fa06c7e4733273af250c6b3",
+        "focus": {
+          "x": 0.417,
+          "y": 0.375,
+          "width": 0.142,
+          "height": 0.108
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Takeout / to go",
+          "context": "On a restaurant window, 포장 means you can take food away. 통닭 is whole fried chicken."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "持ち帰り",
+          "context": "飲食店の窓に書かれた「포장」は、持ち帰りができるという意味です。「통닭」は丸ごとのフライドチキンです。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "外带・打包",
+          "context": "餐厅窗上的“포장”表示可以打包带走。“통닭”是整只炸鸡。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "外帶・打包",
+          "context": "餐廳窗上的「포장」表示可以外帶。「통닭」是整隻炸雞。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/4f693773b1ea1d5442e2bf50a2f5b140a1bd699c1371a4bf9c9c0fe03c4705c8.wav",
+        "sha256": "ab2b219a73fd09baf40d64b4db4bf8ac5d73e95726553280afc47c6be602db3d",
+        "sourceVersion": 1,
+        "text": "포장",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "commons-27000646",
+      "kindID": "kind-no-smoking",
+      "sourceVersion": 1,
+      "korean": "흡연금지",
+      "reviewed": false,
+      "rightsReference": "review.json#commons-27000646",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/commons-27000646.jpg",
+        "sha256": "cc811286c6f41edef7636d9129d045a5a5c8248e50b466d7893785efd8398516",
+        "focus": {
+          "x": 0.33,
+          "y": 0.64,
+          "width": 0.33,
+          "height": 0.12
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "No smoking",
+          "context": "Smoking is prohibited here."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "禁煙",
+          "context": "ここでは喫煙できません。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "禁止吸烟",
+          "context": "此处禁止吸烟。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "禁止吸菸",
+          "context": "此處禁止吸菸。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/7ce7b7b77613709ee0951b72bfe78487c3f9d78aaab9196ac7c5b8a7bc568013.wav",
+        "sha256": "e6ab8370803c18c94b823f0df46537b7308bad0b890711e35f9d6238deff4163",
+        "sourceVersion": 1,
+        "text": "흡연금지",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "commons-26887975",
+      "kindID": "kind-no-entry",
+      "sourceVersion": 1,
+      "korean": "진입금지",
+      "reviewed": false,
+      "rightsReference": "review.json#commons-26887975",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/commons-26887975.jpg",
+        "sha256": "dc60d56d28981e8d208622075189121dd22ac036aa35f78d6bf9e788cd7cf745",
+        "focus": {
+          "x": 0.52,
+          "y": 0.5,
+          "width": 0.035,
+          "height": 0.022
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "No entry",
+          "context": "Do not enter the marked area."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "進入禁止",
+          "context": "表示された区域には入れません。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "禁止进入",
+          "context": "请勿进入标示区域。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "禁止進入",
+          "context": "請勿進入標示區域。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/0d3c61630f8b10997982f2b68a7501433d61e05bf5d6c4f539f9a259efc667dd.wav",
+        "sha256": "3d1e75c290f76699b2ca991b2eb6f030a908c7d8458f6aa0bb743a4216b42597",
+        "sourceVersion": 1,
+        "text": "진입금지",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "commons-29738613",
+      "kindID": "kind-no-parking",
+      "sourceVersion": 1,
+      "korean": "주정차금지",
+      "reviewed": false,
+      "rightsReference": "review.json#commons-29738613",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/commons-29738613.jpg",
+        "sha256": "089b43582e6e9517941c20f697ff55424561e20da9447059207a536baba581d6",
+        "focus": {
+          "x": 0.18,
+          "y": 0.47,
+          "width": 0.13,
+          "height": 0.09
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "No stopping or parking",
+          "context": "Vehicles must not stop or park here."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "駐停車禁止",
+          "context": "ここでは車を止めたり駐車したりできません。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "禁止停车（含临时停车）",
+          "context": "车辆不得在此停留或停放。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "禁止停車（含臨時停車）",
+          "context": "車輛不得在此停留或停放。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/cc61522de72451dcfc80c3b73dcdbbb75d98fc51261b2511f9a13d461f4f82b9.wav",
+        "sha256": "a800bd1b1d1e248cc37221fe389121feb5243204973fcf0174d1f87b7dcc5d24",
+        "sourceVersion": 1,
+        "text": "주정차금지",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    },
+    {
+      "id": "commons-67043692",
+      "kindID": "kind-store",
+      "sourceVersion": 1,
+      "korean": "삼각김밥",
+      "reviewed": false,
+      "rightsReference": "review.json#commons-67043692",
+      "reviewReference": "",
+      "photo": {
+        "path": "photos/commons-67043692.jpg",
+        "sha256": "7c839cc8a451071fc1924e74025f7dd552a803e822c929ff5971a95743e7f4f2",
+        "focus": {
+          "x": 0.19,
+          "y": 0.2,
+          "width": 0.11,
+          "height": 0.05
+        }
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "Triangular gimbap",
+          "context": "A triangular rice snack wrapped in seaweed."
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "三角キンパ",
+          "context": "海苔で包んだ三角形のご飯の軽食です。"
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "三角紫菜包饭",
+          "context": "用海苔包裹的三角形米饭小吃。"
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "meaning": "三角紫菜飯糰",
+          "context": "用海苔包裹的三角形米飯點心。"
+        }
+      ],
+      "pronunciation": {
+        "path": "audio/071d0aa4effd4d9583db03fb74d3127954b2c553f5efbad47dc94cf67a92f368.wav",
+        "sha256": "f60dd9385da59746c20f2f5bb68f40efb105d5f54b2edbd37bd3499e5b3b4b5a",
+        "sourceVersion": 1,
+        "text": "삼각김밥",
+        "language": "kor",
+        "reviewed": false,
+        "approved": false,
+        "reviewReference": ""
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "question-sign-01",
+      "signID": "sign-01",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "You need medicine. Which sign should you look for?",
+          "hint": "Where you buy medicine. 구곡시장 is the shop name; 약국 tells you it’s a pharmacy. A red 약 sign often marks one too.",
+          "explanation": "약국 — Pharmacy",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "Pharmacy",
+              "correct": true
+            },
+            {
+              "id": "sign-02",
+              "text": "Convenience store",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "Bank",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "Currency exchange",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "薬を買いたいです。どの看板を探しますか？",
+          "hint": "薬を買える場所です。「구곡시장」は店名で、「약국」が薬局を表します。赤い「약」の看板も目印です。",
+          "explanation": "약국 — 薬局",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "薬局",
+              "correct": true
+            },
+            {
+              "id": "sign-02",
+              "text": "コンビニ",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "両替",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你想买药。应该找哪个招牌？",
+          "hint": "买药的地方。“구곡시장”是店名，“약국”表示药店。红色的“약”字招牌也是标志。",
+          "explanation": "약국 — 药店",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "药店",
+              "correct": true
+            },
+            {
+              "id": "sign-02",
+              "text": "便利店",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "银行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "货币兑换",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你想買藥。應該找哪個招牌？",
+          "hint": "買藥的地方。「구곡시장」是店名，「약국」表示藥局。紅色的「약」字招牌也是標誌。",
+          "explanation": "약국 — 藥局",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "藥局",
+              "correct": true
+            },
+            {
+              "id": "sign-02",
+              "text": "便利商店",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "貨幣兌換",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-sign-02",
+      "signID": "sign-02",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "You need a drink and a quick snack. Which shop sign fits?",
+          "hint": "Snacks, drinks, and travel basics, often open 24 hours. 휴게소 means a highway rest area.",
+          "explanation": "편의점 — Convenience store",
+          "choices": [
+            {
+              "id": "sign-02",
+              "text": "Convenience store",
+              "correct": true
+            },
+            {
+              "id": "sign-03",
+              "text": "Bank",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "Currency exchange",
+              "correct": false
+            },
+            {
+              "id": "sign-05",
+              "text": "Hospital",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "飲み物と軽食を買いたいです。どのお店の看板が合いますか？",
+          "hint": "軽食や飲み物、旅の必需品が買え、24時間営業も多いお店です。「휴게소」は高速道路のサービスエリアです。",
+          "explanation": "편의점 — コンビニ",
+          "choices": [
+            {
+              "id": "sign-02",
+              "text": "コンビニ",
+              "correct": true
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "両替",
+              "correct": false
+            },
+            {
+              "id": "sign-05",
+              "text": "病院",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你想买饮料和零食。哪个商店招牌合适？",
+          "hint": "可以买零食、饮料和旅行日用品，很多是24小时营业。“휴게소”是高速公路服务区。",
+          "explanation": "편의점 — 便利店",
+          "choices": [
+            {
+              "id": "sign-02",
+              "text": "便利店",
+              "correct": true
+            },
+            {
+              "id": "sign-03",
+              "text": "银行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "货币兑换",
+              "correct": false
+            },
+            {
+              "id": "sign-05",
+              "text": "医院",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你想買飲料和零食。哪個商店招牌合適？",
+          "hint": "可以買零食、飲料和旅行日用品，很多是24小時營業。「휴게소」是高速公路休息站。",
+          "explanation": "편의점 — 便利商店",
+          "choices": [
+            {
+              "id": "sign-02",
+              "text": "便利商店",
+              "correct": true
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "貨幣兌換",
+              "correct": false
+            },
+            {
+              "id": "sign-05",
+              "text": "醫院",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-sign-03",
+      "signID": "sign-03",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "You need a bank counter. Which sign fits?",
+          "hint": "신한 is the bank’s name; 은행 means bank. 365일 means its ATM corner is open every day.",
+          "explanation": "은행 — Bank",
+          "choices": [
+            {
+              "id": "sign-03",
+              "text": "Bank",
+              "correct": true
+            },
+            {
+              "id": "sign-04",
+              "text": "Currency exchange",
+              "correct": false
+            },
+            {
+              "id": "sign-05",
+              "text": "Hospital",
+              "correct": false
+            },
+            {
+              "id": "sign-06",
+              "text": "Restroom / toilet",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "銀行の窓口を探しています。どの看板が合いますか？",
+          "hint": "「신한」は銀行名で、「은행」が銀行を表します。「365일」はATMコーナーが毎日利用できるという意味です。",
+          "explanation": "은행 — 銀行",
+          "choices": [
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": true
+            },
+            {
+              "id": "sign-04",
+              "text": "両替",
+              "correct": false
+            },
+            {
+              "id": "sign-05",
+              "text": "病院",
+              "correct": false
+            },
+            {
+              "id": "sign-06",
+              "text": "トイレ",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你在找银行柜台。哪个招牌合适？",
+          "hint": "“신한”是银行名称，“은행”表示银行。“365일”指自动取款区每天开放。",
+          "explanation": "은행 — 银行",
+          "choices": [
+            {
+              "id": "sign-03",
+              "text": "银行",
+              "correct": true
+            },
+            {
+              "id": "sign-04",
+              "text": "货币兑换",
+              "correct": false
+            },
+            {
+              "id": "sign-05",
+              "text": "医院",
+              "correct": false
+            },
+            {
+              "id": "sign-06",
+              "text": "洗手间",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你在找銀行櫃檯。哪個招牌合適？",
+          "hint": "「신한」是銀行名稱，「은행」表示銀行。「365일」指自動提款區每天開放。",
+          "explanation": "은행 — 銀行",
+          "choices": [
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": true
+            },
+            {
+              "id": "sign-04",
+              "text": "貨幣兌換",
+              "correct": false
+            },
+            {
+              "id": "sign-05",
+              "text": "醫院",
+              "correct": false
+            },
+            {
+              "id": "sign-06",
+              "text": "洗手間",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-sign-04",
+      "signID": "sign-04",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "You want to exchange foreign currency. Which sign fits?",
+          "hint": "Changing money. 대사관 앞 means “in front of the embassy.” Money changers often list USD, JPY, and CNY rates.",
+          "explanation": "환전 — Currency exchange",
+          "choices": [
+            {
+              "id": "sign-04",
+              "text": "Currency exchange",
+              "correct": true
+            },
+            {
+              "id": "sign-05",
+              "text": "Hospital",
+              "correct": false
+            },
+            {
+              "id": "sign-06",
+              "text": "Restroom / toilet",
+              "correct": false
+            },
+            {
+              "id": "sign-07",
+              "text": "Mart / grocery store",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "外貨を両替したいです。どの看板が合いますか？",
+          "hint": "お金を両替すること。「대사관 앞」は「大使館前」という意味です。両替所ではドル・円・人民元のレートがよく表示されます。",
+          "explanation": "환전 — 両替",
+          "choices": [
+            {
+              "id": "sign-04",
+              "text": "両替",
+              "correct": true
+            },
+            {
+              "id": "sign-05",
+              "text": "病院",
+              "correct": false
+            },
+            {
+              "id": "sign-06",
+              "text": "トイレ",
+              "correct": false
+            },
+            {
+              "id": "sign-07",
+              "text": "スーパー",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你想兑换外币。哪个招牌合适？",
+          "hint": "指兑换外币。“대사관 앞”意思是“大使馆前”。兑换处常标出美元、日元、人民币汇率。",
+          "explanation": "환전 — 货币兑换",
+          "choices": [
+            {
+              "id": "sign-04",
+              "text": "货币兑换",
+              "correct": true
+            },
+            {
+              "id": "sign-05",
+              "text": "医院",
+              "correct": false
+            },
+            {
+              "id": "sign-06",
+              "text": "洗手间",
+              "correct": false
+            },
+            {
+              "id": "sign-07",
+              "text": "超市",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你想兌換外幣。哪個招牌合適？",
+          "hint": "指兌換外幣。「대사관 앞」意思是「大使館前」。兌換處常標出美元、日圓、人民幣匯率。",
+          "explanation": "환전 — 貨幣兌換",
+          "choices": [
+            {
+              "id": "sign-04",
+              "text": "貨幣兌換",
+              "correct": true
+            },
+            {
+              "id": "sign-05",
+              "text": "醫院",
+              "correct": false
+            },
+            {
+              "id": "sign-06",
+              "text": "洗手間",
+              "correct": false
+            },
+            {
+              "id": "sign-07",
+              "text": "超市",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-sign-05",
+      "signID": "sign-05",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "You need to see a doctor. Which sign fits?",
+          "hint": "서울대학교 is Seoul National University, so this is its hospital. Smaller clinics often use 의원 instead.",
+          "explanation": "병원 — Hospital",
+          "choices": [
+            {
+              "id": "sign-05",
+              "text": "Hospital",
+              "correct": true
+            },
+            {
+              "id": "sign-06",
+              "text": "Restroom / toilet",
+              "correct": false
+            },
+            {
+              "id": "sign-07",
+              "text": "Mart / grocery store",
+              "correct": false
+            },
+            {
+              "id": "sign-08",
+              "text": "Laundromat",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "医師の診察を受けたいです。どの看板が合いますか？",
+          "hint": "「서울대학교」はソウル大学校なので、ここはその病院です。小さな診療所には「의원」がよく使われます。",
+          "explanation": "병원 — 病院",
+          "choices": [
+            {
+              "id": "sign-05",
+              "text": "病院",
+              "correct": true
+            },
+            {
+              "id": "sign-06",
+              "text": "トイレ",
+              "correct": false
+            },
+            {
+              "id": "sign-07",
+              "text": "スーパー",
+              "correct": false
+            },
+            {
+              "id": "sign-08",
+              "text": "コインランドリー",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你需要看医生。哪个招牌合适？",
+          "hint": "“서울대학교”是首尔大学，这里是它的医院。小型诊所常用“의원”。",
+          "explanation": "병원 — 医院",
+          "choices": [
+            {
+              "id": "sign-05",
+              "text": "医院",
+              "correct": true
+            },
+            {
+              "id": "sign-06",
+              "text": "洗手间",
+              "correct": false
+            },
+            {
+              "id": "sign-07",
+              "text": "超市",
+              "correct": false
+            },
+            {
+              "id": "sign-08",
+              "text": "自助洗衣店",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你需要看醫生。哪個招牌合適？",
+          "hint": "「서울대학교」是首爾大學，這裡是它的醫院。小型診所常用「의원」。",
+          "explanation": "병원 — 醫院",
+          "choices": [
+            {
+              "id": "sign-05",
+              "text": "醫院",
+              "correct": true
+            },
+            {
+              "id": "sign-06",
+              "text": "洗手間",
+              "correct": false
+            },
+            {
+              "id": "sign-07",
+              "text": "超市",
+              "correct": false
+            },
+            {
+              "id": "sign-08",
+              "text": "自助洗衣店",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-sign-06",
+      "signID": "sign-06",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "You are looking for a restroom. Which sign fits?",
+          "hint": "You’ll see this in stations, malls, and parks. It usually comes with figures for women and men.",
+          "explanation": "화장실 — Restroom / toilet",
+          "choices": [
+            {
+              "id": "sign-06",
+              "text": "Restroom / toilet",
+              "correct": true
+            },
+            {
+              "id": "sign-07",
+              "text": "Mart / grocery store",
+              "correct": false
+            },
+            {
+              "id": "sign-08",
+              "text": "Laundromat",
+              "correct": false
+            },
+            {
+              "id": "sign-09",
+              "text": "Takeout / to go",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "トイレを探しています。どの看板が合いますか？",
+          "hint": "駅やショッピングモール、公園で見かける言葉です。たいてい男女のマークと一緒に表示されます。",
+          "explanation": "화장실 — トイレ",
+          "choices": [
+            {
+              "id": "sign-06",
+              "text": "トイレ",
+              "correct": true
+            },
+            {
+              "id": "sign-07",
+              "text": "スーパー",
+              "correct": false
+            },
+            {
+              "id": "sign-08",
+              "text": "コインランドリー",
+              "correct": false
+            },
+            {
+              "id": "sign-09",
+              "text": "持ち帰り",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你在找洗手间。哪个招牌合适？",
+          "hint": "在车站、商场和公园都能看到。通常会搭配男女图标。",
+          "explanation": "화장실 — 洗手间",
+          "choices": [
+            {
+              "id": "sign-06",
+              "text": "洗手间",
+              "correct": true
+            },
+            {
+              "id": "sign-07",
+              "text": "超市",
+              "correct": false
+            },
+            {
+              "id": "sign-08",
+              "text": "自助洗衣店",
+              "correct": false
+            },
+            {
+              "id": "sign-09",
+              "text": "外带・打包",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你在找洗手間。哪個招牌合適？",
+          "hint": "在車站、商場和公園都看得到。通常會搭配男女圖示。",
+          "explanation": "화장실 — 洗手間",
+          "choices": [
+            {
+              "id": "sign-06",
+              "text": "洗手間",
+              "correct": true
+            },
+            {
+              "id": "sign-07",
+              "text": "超市",
+              "correct": false
+            },
+            {
+              "id": "sign-08",
+              "text": "自助洗衣店",
+              "correct": false
+            },
+            {
+              "id": "sign-09",
+              "text": "外帶・打包",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-sign-07",
+      "signID": "sign-07",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "You want a grocery mart. Which sign fits?",
+          "hint": "From the English “mart.” 농협 하나로마트 is a grocery chain run by farmers’ cooperatives; this one sells Jeju tangerines.",
+          "explanation": "마트 — Mart / grocery store",
+          "choices": [
+            {
+              "id": "sign-07",
+              "text": "Mart / grocery store",
+              "correct": true
+            },
+            {
+              "id": "sign-08",
+              "text": "Laundromat",
+              "correct": false
+            },
+            {
+              "id": "sign-09",
+              "text": "Takeout / to go",
+              "correct": false
+            },
+            {
+              "id": "sign-01",
+              "text": "Pharmacy",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "食料品を買うマートを探しています。どの看板が合いますか？",
+          "hint": "英語の「mart」から来た言葉です。「농협 하나로마트」は農協が運営するスーパーで、ここでは済州のみかんを売っています。",
+          "explanation": "마트 — スーパー",
+          "choices": [
+            {
+              "id": "sign-07",
+              "text": "スーパー",
+              "correct": true
+            },
+            {
+              "id": "sign-08",
+              "text": "コインランドリー",
+              "correct": false
+            },
+            {
+              "id": "sign-09",
+              "text": "持ち帰り",
+              "correct": false
+            },
+            {
+              "id": "sign-01",
+              "text": "薬局",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你在找购买食品的超市。哪个招牌合适？",
+          "hint": "来自英语“mart”。“농협 하나로마트”是农协经营的超市连锁，这家店卖济州橘子。",
+          "explanation": "마트 — 超市",
+          "choices": [
+            {
+              "id": "sign-07",
+              "text": "超市",
+              "correct": true
+            },
+            {
+              "id": "sign-08",
+              "text": "自助洗衣店",
+              "correct": false
+            },
+            {
+              "id": "sign-09",
+              "text": "外带・打包",
+              "correct": false
+            },
+            {
+              "id": "sign-01",
+              "text": "药店",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你在找購買食品的超市。哪個招牌合適？",
+          "hint": "來自英語「mart」。「농협 하나로마트」是農協經營的超市連鎖，這家店賣濟州橘子。",
+          "explanation": "마트 — 超市",
+          "choices": [
+            {
+              "id": "sign-07",
+              "text": "超市",
+              "correct": true
+            },
+            {
+              "id": "sign-08",
+              "text": "自助洗衣店",
+              "correct": false
+            },
+            {
+              "id": "sign-09",
+              "text": "外帶・打包",
+              "correct": false
+            },
+            {
+              "id": "sign-01",
+              "text": "藥局",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-sign-08",
+      "signID": "sign-08",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "You need a place to wash clothes. Which sign fits?",
+          "hint": "빨래 means laundry and 방 means room. This one also cleans sneakers (운동화), shoes (구두), and bedding (이불).",
+          "explanation": "빨래방 — Laundromat",
+          "choices": [
+            {
+              "id": "sign-08",
+              "text": "Laundromat",
+              "correct": true
+            },
+            {
+              "id": "sign-09",
+              "text": "Takeout / to go",
+              "correct": false
+            },
+            {
+              "id": "sign-01",
+              "text": "Pharmacy",
+              "correct": false
+            },
+            {
+              "id": "sign-02",
+              "text": "Convenience store",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "衣類を洗う場所が必要です。どの看板が合いますか？",
+          "hint": "「빨래」は洗濯、「방」は部屋という意味です。この店はスニーカー（운동화）、靴（구두）、布団（이불）も洗います。",
+          "explanation": "빨래방 — コインランドリー",
+          "choices": [
+            {
+              "id": "sign-08",
+              "text": "コインランドリー",
+              "correct": true
+            },
+            {
+              "id": "sign-09",
+              "text": "持ち帰り",
+              "correct": false
+            },
+            {
+              "id": "sign-01",
+              "text": "薬局",
+              "correct": false
+            },
+            {
+              "id": "sign-02",
+              "text": "コンビニ",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你需要洗衣服的地方。哪个招牌合适？",
+          "hint": "“빨래”是洗衣服，“방”是房间。这家店也洗运动鞋（운동화）、皮鞋（구두）和被子（이불）。",
+          "explanation": "빨래방 — 自助洗衣店",
+          "choices": [
+            {
+              "id": "sign-08",
+              "text": "自助洗衣店",
+              "correct": true
+            },
+            {
+              "id": "sign-09",
+              "text": "外带・打包",
+              "correct": false
+            },
+            {
+              "id": "sign-01",
+              "text": "药店",
+              "correct": false
+            },
+            {
+              "id": "sign-02",
+              "text": "便利店",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你需要洗衣服的地方。哪個招牌合適？",
+          "hint": "「빨래」是洗衣服，「방」是房間。這家店也洗運動鞋（운동화）、皮鞋（구두）和被子（이불）。",
+          "explanation": "빨래방 — 自助洗衣店",
+          "choices": [
+            {
+              "id": "sign-08",
+              "text": "自助洗衣店",
+              "correct": true
+            },
+            {
+              "id": "sign-09",
+              "text": "外帶・打包",
+              "correct": false
+            },
+            {
+              "id": "sign-01",
+              "text": "藥局",
+              "correct": false
+            },
+            {
+              "id": "sign-02",
+              "text": "便利商店",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-sign-09",
+      "signID": "sign-09",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "You want food packed to take away. Which word fits?",
+          "hint": "On a restaurant window, 포장 means you can take food away. 통닭 is whole fried chicken.",
+          "explanation": "포장 — Takeout / to go",
+          "choices": [
+            {
+              "id": "sign-09",
+              "text": "Takeout / to go",
+              "correct": true
+            },
+            {
+              "id": "sign-01",
+              "text": "Pharmacy",
+              "correct": false
+            },
+            {
+              "id": "sign-02",
+              "text": "Convenience store",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "Bank",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "料理を持ち帰りたいです。どの言葉が合いますか？",
+          "hint": "飲食店の窓に書かれた「포장」は、持ち帰りができるという意味です。「통닭」は丸ごとのフライドチキンです。",
+          "explanation": "포장 — 持ち帰り",
+          "choices": [
+            {
+              "id": "sign-09",
+              "text": "持ち帰り",
+              "correct": true
+            },
+            {
+              "id": "sign-01",
+              "text": "薬局",
+              "correct": false
+            },
+            {
+              "id": "sign-02",
+              "text": "コンビニ",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你想把食物打包带走。哪个词合适？",
+          "hint": "餐厅窗上的“포장”表示可以打包带走。“통닭”是整只炸鸡。",
+          "explanation": "포장 — 外带・打包",
+          "choices": [
+            {
+              "id": "sign-09",
+              "text": "外带・打包",
+              "correct": true
+            },
+            {
+              "id": "sign-01",
+              "text": "药店",
+              "correct": false
+            },
+            {
+              "id": "sign-02",
+              "text": "便利店",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "银行",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "你想把食物打包帶走。哪個詞合適？",
+          "hint": "餐廳窗上的「포장」表示可以外帶。「통닭」是整隻炸雞。",
+          "explanation": "포장 — 外帶・打包",
+          "choices": [
+            {
+              "id": "sign-09",
+              "text": "外帶・打包",
+              "correct": true
+            },
+            {
+              "id": "sign-01",
+              "text": "藥局",
+              "correct": false
+            },
+            {
+              "id": "sign-02",
+              "text": "便利商店",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-commons-27000646",
+      "signID": "commons-27000646",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "Which Korean sign says that smoking is prohibited?",
+          "hint": "Smoking is prohibited here.",
+          "explanation": "흡연금지 — No smoking",
+          "choices": [
+            {
+              "id": "commons-27000646",
+              "text": "No smoking",
+              "correct": true
+            },
+            {
+              "id": "sign-01",
+              "text": "Pharmacy",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "Bank",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "Currency exchange",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "喫煙を禁止している韓国語の表示はどれですか？",
+          "hint": "ここでは喫煙できません。",
+          "explanation": "흡연금지 — 禁煙",
+          "choices": [
+            {
+              "id": "commons-27000646",
+              "text": "禁煙",
+              "correct": true
+            },
+            {
+              "id": "sign-01",
+              "text": "薬局",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "両替",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "哪个韩语标志表示禁止吸烟？",
+          "hint": "此处禁止吸烟。",
+          "explanation": "흡연금지 — 禁止吸烟",
+          "choices": [
+            {
+              "id": "commons-27000646",
+              "text": "禁止吸烟",
+              "correct": true
+            },
+            {
+              "id": "sign-01",
+              "text": "药店",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "银行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "货币兑换",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "哪個韓語標誌表示禁止吸菸？",
+          "hint": "此處禁止吸菸。",
+          "explanation": "흡연금지 — 禁止吸菸",
+          "choices": [
+            {
+              "id": "commons-27000646",
+              "text": "禁止吸菸",
+              "correct": true
+            },
+            {
+              "id": "sign-01",
+              "text": "藥局",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "貨幣兌換",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-commons-26887975",
+      "signID": "commons-26887975",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "Which Korean sign says not to enter the area?",
+          "hint": "Do not enter the marked area.",
+          "explanation": "진입금지 — No entry",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "Pharmacy",
+              "correct": false
+            },
+            {
+              "id": "commons-26887975",
+              "text": "No entry",
+              "correct": true
+            },
+            {
+              "id": "sign-03",
+              "text": "Bank",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "Currency exchange",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "その区域への進入を禁止する韓国語の表示はどれですか？",
+          "hint": "表示された区域には入れません。",
+          "explanation": "진입금지 — 進入禁止",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "薬局",
+              "correct": false
+            },
+            {
+              "id": "commons-26887975",
+              "text": "進入禁止",
+              "correct": true
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "両替",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "哪个韩语标志表示禁止进入该区域？",
+          "hint": "请勿进入标示区域。",
+          "explanation": "진입금지 — 禁止进入",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "药店",
+              "correct": false
+            },
+            {
+              "id": "commons-26887975",
+              "text": "禁止进入",
+              "correct": true
+            },
+            {
+              "id": "sign-03",
+              "text": "银行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "货币兑换",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "哪個韓語標誌表示禁止進入該區域？",
+          "hint": "請勿進入標示區域。",
+          "explanation": "진입금지 — 禁止進入",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "藥局",
+              "correct": false
+            },
+            {
+              "id": "commons-26887975",
+              "text": "禁止進入",
+              "correct": true
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "貨幣兌換",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-commons-29738613",
+      "signID": "commons-29738613",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "Which Korean sign prohibits both stopping and parking?",
+          "hint": "Vehicles must not stop or park here.",
+          "explanation": "주정차금지 — No stopping or parking",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "Pharmacy",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "Bank",
+              "correct": false
+            },
+            {
+              "id": "commons-29738613",
+              "text": "No stopping or parking",
+              "correct": true
+            },
+            {
+              "id": "sign-04",
+              "text": "Currency exchange",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "停車と駐車の両方を禁止する韓国語の表示はどれですか？",
+          "hint": "ここでは車を止めたり駐車したりできません。",
+          "explanation": "주정차금지 — 駐停車禁止",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "薬局",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "commons-29738613",
+              "text": "駐停車禁止",
+              "correct": true
+            },
+            {
+              "id": "sign-04",
+              "text": "両替",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "哪个韩语标志同时禁止临时停车和停车？",
+          "hint": "车辆不得在此停留或停放。",
+          "explanation": "주정차금지 — 禁止停车（含临时停车）",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "药店",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "银行",
+              "correct": false
+            },
+            {
+              "id": "commons-29738613",
+              "text": "禁止停车（含临时停车）",
+              "correct": true
+            },
+            {
+              "id": "sign-04",
+              "text": "货币兑换",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "哪個韓語標誌同時禁止臨時停車和停車？",
+          "hint": "車輛不得在此停留或停放。",
+          "explanation": "주정차금지 — 禁止停車（含臨時停車）",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "藥局",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "commons-29738613",
+              "text": "禁止停車（含臨時停車）",
+              "correct": true
+            },
+            {
+              "id": "sign-04",
+              "text": "貨幣兌換",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-commons-67043692",
+      "signID": "commons-67043692",
+      "sourceVersion": 1,
+      "reviewed": false,
+      "translations": [
+        {
+          "locale": "en",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "Which Korean sign labels triangular gimbap?",
+          "hint": "A triangular rice snack wrapped in seaweed.",
+          "explanation": "삼각김밥 — Triangular gimbap",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "Pharmacy",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "Bank",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "Currency exchange",
+              "correct": false
+            },
+            {
+              "id": "commons-67043692",
+              "text": "Triangular gimbap",
+              "correct": true
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "三角キンパを示す韓国語の表示はどれですか？",
+          "hint": "海苔で包んだ三角形のご飯の軽食です。",
+          "explanation": "삼각김밥 — 三角キンパ",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "薬局",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "両替",
+              "correct": false
+            },
+            {
+              "id": "commons-67043692",
+              "text": "三角キンパ",
+              "correct": true
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hans",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "哪个韩语标牌写着三角紫菜包饭？",
+          "hint": "用海苔包裹的三角形米饭小吃。",
+          "explanation": "삼각김밥 — 三角紫菜包饭",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "药店",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "银行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "货币兑换",
+              "correct": false
+            },
+            {
+              "id": "commons-67043692",
+              "text": "三角紫菜包饭",
+              "correct": true
+            }
+          ]
+        },
+        {
+          "locale": "zh-Hant",
+          "sourceVersion": 1,
+          "reviewed": false,
+          "prompt": "哪個韓語標牌寫著三角紫菜飯糰？",
+          "hint": "用海苔包裹的三角形米飯點心。",
+          "explanation": "삼각김밥 — 三角紫菜飯糰",
+          "choices": [
+            {
+              "id": "sign-01",
+              "text": "藥局",
+              "correct": false
+            },
+            {
+              "id": "sign-03",
+              "text": "銀行",
+              "correct": false
+            },
+            {
+              "id": "sign-04",
+              "text": "貨幣兌換",
+              "correct": false
+            },
+            {
+              "id": "commons-67043692",
+              "text": "三角紫菜飯糰",
+              "correct": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

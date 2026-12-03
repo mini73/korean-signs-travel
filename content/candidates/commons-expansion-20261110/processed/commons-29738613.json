@@ -1,0 +1,31 @@
+{
+  "derivative" : "commons-29738613.jpg",
+  "height" : 712,
+  "humanReviewed" : false,
+  "id" : "commons-29738613",
+  "observations" : [
+    {
+      "box" : {
+        "height" : 0.061797752808988804,
+        "width" : 0.10174418647508113,
+        "x" : 0.19040697634966872,
+        "y" : 0.48595505591335042
+      },
+      "confidence" : 0.5,
+      "text" : "주정차금"
+    },
+    {
+      "box" : {
+        "height" : 0.088887193229761019,
+        "width" : 0.11352177864111568,
+        "x" : 0.34294841293549144,
+        "y" : 0.35758343034723938
+      },
+      "confidence" : 1,
+      "text" : "견인지역"
+    }
+  ],
+  "ocrEngine" : "Apple Vision accurate ko-KR\/en-US; no language correction",
+  "original" : "\/Users\/imgyeongmin\/ai work\/korean-signs-travel\/content\/candidates\/commons-expansion-20261110\/originals\/commons-29738613.jpg",
+  "width" : 1656
+}

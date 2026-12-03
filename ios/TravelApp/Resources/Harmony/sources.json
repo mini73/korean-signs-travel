@@ -1,0 +1,47 @@
+[
+  {
+    "file": "SongMyung-Regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/songmyung/SongMyung-Regular.ttf",
+    "sha256": "7f90ab20250911560212cc5819c7b205f9c6644bb96b65095d89fcae096bbf58"
+  },
+  {
+    "file": "songmyung-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/songmyung/OFL.txt",
+    "sha256": "40bd3f35477284c021978816e9d3b8723ff2283fd7065fafaa5bb3004e41b237"
+  },
+  {
+    "file": "BlackHanSans-Regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/blackhansans/BlackHanSans-Regular.ttf",
+    "sha256": "31960809284026681774a8e52dc19ebcad26cf69b0ad9d560f288296fbb52739"
+  },
+  {
+    "file": "blackhansans-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/blackhansans/OFL.txt",
+    "sha256": "c324192c8b3a988bae45a9a7e4ac1258b684739003bda114e0523423440457c9"
+  },
+  {
+    "file": "GothicA1-Regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/gothica1/GothicA1-Regular.ttf",
+    "sha256": "211151bea98098c579610ab1114bb1bfe909057207db561f357b896d076c21ac"
+  },
+  {
+    "file": "GothicA1-Medium.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/gothica1/GothicA1-Medium.ttf",
+    "sha256": "c8a0eb56fa6b13448688fed0799d503fe536a8c6b7acfafdfd580edb9c4c2192"
+  },
+  {
+    "file": "GothicA1-Bold.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/gothica1/GothicA1-Bold.ttf",
+    "sha256": "2e883fa0ae548000996258b4101f2bb732a28b197264f49621a2cb16d6e9f126"
+  },
+  {
+    "file": "GothicA1-ExtraBold.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/gothica1/GothicA1-ExtraBold.ttf",
+    "sha256": "37a65353a646fea5a1ac90585d1bb8f9b997ecae0b79c4f1f187566f910e3f9d"
+  },
+  {
+    "file": "gothica1-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/gothica1/OFL.txt",
+    "sha256": "ed95c33f80ccca002e3a360b683c43368f9c5eb024e5b992abb51af3c10b59bc"
+  }
+]

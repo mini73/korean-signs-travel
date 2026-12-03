@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": "en",
+      "uiState": "source",
+      "contentState": "pendingReview",
+      "selectable": false
+    },
+    {
+      "id": "ja",
+      "uiState": "pendingReview",
+      "contentState": "pendingReview",
+      "selectable": false
+    },
+    {
+      "id": "zh-Hans",
+      "uiState": "pendingReview",
+      "contentState": "pendingReview",
+      "selectable": false
+    },
+    {
+      "id": "zh-Hant",
+      "uiState": "pendingReview",
+      "contentState": "pendingReview",
+      "selectable": false
+    }
+  ],
+  "candidates": [
+    "es",
+    "pt-BR",
+    "fr",
+    "de",
+    "vi",
+    "th",
+    "id",
+    "ru"
+  ]
+}

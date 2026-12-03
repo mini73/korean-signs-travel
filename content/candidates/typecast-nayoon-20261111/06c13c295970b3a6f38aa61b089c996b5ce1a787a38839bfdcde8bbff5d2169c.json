@@ -1,0 +1,37 @@
+{
+  "key": "06c13c295970b3a6f38aa61b089c996b5ce1a787a38839bfdcde8bbff5d2169c",
+  "request": {
+    "text": "마트",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "sign-07",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "06c13c295970b3a6f38aa61b089c996b5ce1a787a38839bfdcde8bbff5d2169c.wav",
+  "sha256": "5c15f5f5dba2349100d72f6ffd011ffb836e86bbb1b4b9b1e4febccdd0571e69",
+  "bytes": 145574,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1.65,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

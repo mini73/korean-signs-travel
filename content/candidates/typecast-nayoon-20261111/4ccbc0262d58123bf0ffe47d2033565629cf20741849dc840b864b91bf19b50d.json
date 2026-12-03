@@ -1,0 +1,37 @@
+{
+  "key": "4ccbc0262d58123bf0ffe47d2033565629cf20741849dc840b864b91bf19b50d",
+  "request": {
+    "text": "은행",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "sign-03",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "4ccbc0262d58123bf0ffe47d2033565629cf20741849dc840b864b91bf19b50d.wav",
+  "sha256": "a02dac82ced478afedf750d096b637e4a29b77b1672db7b1fc96807151b25a87",
+  "bytes": 101474,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1.15,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

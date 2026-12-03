@@ -1,0 +1,41 @@
+{
+  "derivative" : "commons-26887975.jpg",
+  "height" : 1350,
+  "humanReviewed" : false,
+  "id" : "commons-26887975",
+  "observations" : [
+    {
+      "box" : {
+        "height" : 0.038840281168619928,
+        "width" : 0.060007489522298174,
+        "x" : 0.52142527781195425,
+        "y" : 0.40358047360273686
+      },
+      "confidence" : 0.30000001192092896,
+      "text" : "우수 내 즐입세다"
+    },
+    {
+      "box" : {
+        "height" : 0.011851852205064572,
+        "width" : 0.026162789662679042,
+        "x" : 0.52325581439831159,
+        "y" : 0.50962962961793523
+      },
+      "confidence" : 1,
+      "text" : "진입금지"
+    },
+    {
+      "box" : {
+        "height" : 0.0061498707312124257,
+        "width" : 0.023255814446343281,
+        "x" : 0.56976744154136316,
+        "y" : 0.5116279068969688
+      },
+      "confidence" : 0.5,
+      "text" : "수영금시"
+    }
+  ],
+  "ocrEngine" : "Apple Vision accurate ko-KR\/en-US; no language correction",
+  "original" : "\/Users\/imgyeongmin\/ai work\/korean-signs-travel\/content\/candidates\/commons-expansion-20261110\/originals\/commons-26887975.jpg",
+  "width" : 1800
+}

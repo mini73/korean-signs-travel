@@ -1,0 +1,37 @@
+{
+  "key": "4f693773b1ea1d5442e2bf50a2f5b140a1bd699c1371a4bf9c9c0fe03c4705c8",
+  "request": {
+    "text": "포장",
+    "voice_id": "tc_6aab6f4f07622ec83b7ec21a",
+    "model": "ssfm-v31",
+    "language": "kor",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1
+    },
+    "output": {
+      "audio_format": "wav",
+      "target_lufs": -14
+    }
+  },
+  "signs": [
+    {
+      "id": "sign-09",
+      "sourceVersion": 1
+    }
+  ],
+  "file": "4f693773b1ea1d5442e2bf50a2f5b140a1bd699c1371a4bf9c9c0fe03c4705c8.wav",
+  "sha256": "ab2b219a73fd09baf40d64b4db4bf8ac5d73e95726553280afc47c6be602db3d",
+  "bytes": 97064,
+  "format": "wav",
+  "sampleRate": 44100,
+  "duration": 1.1,
+  "status": "generated-unreviewed",
+  "reviewed": false,
+  "approved": false,
+  "attribution": {
+    "source": "api-page",
+    "generatedBy": "codex"
+  }
+}

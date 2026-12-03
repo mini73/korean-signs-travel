@@ -1,0 +1,171 @@
+{
+  "status": "machine-visual-comparison-not-human-approval",
+  "selected": [
+    {
+      "pageID": 27000646,
+      "korean": "흡연금지",
+      "kindID": "kind-no-smoking",
+      "focus": [
+        0.33,
+        0.64,
+        0.33,
+        0.12
+      ],
+      "meanings": [
+        "No smoking",
+        "禁煙",
+        "禁止吸烟",
+        "禁止吸菸"
+      ],
+      "contexts": [
+        "Smoking is prohibited here.",
+        "ここでは喫煙できません。",
+        "此处禁止吸烟。",
+        "此處禁止吸菸。"
+      ],
+      "prompts": [
+        "Which Korean sign says that smoking is prohibited?",
+        "喫煙を禁止している韓国語の表示はどれですか？",
+        "哪个韩语标志表示禁止吸烟？",
+        "哪個韓語標誌表示禁止吸菸？"
+      ],
+      "corrections": [],
+      "notes": "Target readable. Background English university name does not translate target. No visible person. University branding requires final review."
+    },
+    {
+      "pageID": 26887975,
+      "korean": "진입금지",
+      "kindID": "kind-no-entry",
+      "focus": [
+        0.52,
+        0.5,
+        0.035,
+        0.022
+      ],
+      "meanings": [
+        "No entry",
+        "進入禁止",
+        "禁止进入",
+        "禁止進入"
+      ],
+      "contexts": [
+        "Do not enter the marked area.",
+        "表示された区域には入れません。",
+        "请勿进入标示区域。",
+        "請勿進入標示區域。"
+      ],
+      "prompts": [
+        "Which Korean sign says not to enter the area?",
+        "その区域への進入を禁止する韓国語の表示はどれですか？",
+        "哪个韩语标志表示禁止进入该区域？",
+        "哪個韓語標誌表示禁止進入該區域？"
+      ],
+      "corrections": [
+        {
+          "raw": "수영금시",
+          "visual": "수영금지",
+          "scope": "adjacent text, not learning target"
+        }
+      ],
+      "notes": "Target visible when enlarged but small in full-frame thumbnail: human mobile readability review required. No English translation of target observed. Distant people are not identifiable at processed resolution."
+    },
+    {
+      "pageID": 29738613,
+      "korean": "주정차금지",
+      "kindID": "kind-no-parking",
+      "focus": [
+        0.18,
+        0.47,
+        0.13,
+        0.09
+      ],
+      "meanings": [
+        "No stopping or parking",
+        "駐停車禁止",
+        "禁止停车（含临时停车）",
+        "禁止停車（含臨時停車）"
+      ],
+      "contexts": [
+        "Vehicles must not stop or park here.",
+        "ここでは車を止めたり駐車したりできません。",
+        "车辆不得在此停留或停放。",
+        "車輛不得在此停留或停放。"
+      ],
+      "prompts": [
+        "Which Korean sign prohibits both stopping and parking?",
+        "停車と駐車の両方を禁止する韓国語の表示はどれですか？",
+        "哪个韩语标志同时禁止临时停车和停车？",
+        "哪個韓語標誌同時禁止臨時停車和停車？"
+      ],
+      "corrections": [
+        {
+          "raw": "주정차금",
+          "visual": "주정차금지",
+          "scope": "target final syllable visible in photo"
+        }
+      ],
+      "notes": "Slightly soft original; full image reviewed. No English answer observed. Traffic pictogram supplies contextual cue, not removed. Final readability review pending."
+    },
+    {
+      "pageID": 67043692,
+      "korean": "삼각김밥",
+      "kindID": "kind-store",
+      "focus": [
+        0.19,
+        0.2,
+        0.11,
+        0.05
+      ],
+      "meanings": [
+        "Triangular gimbap",
+        "三角キンパ",
+        "三角紫菜包饭",
+        "三角紫菜飯糰"
+      ],
+      "contexts": [
+        "A triangular rice snack wrapped in seaweed.",
+        "海苔で包んだ三角形のご飯の軽食です。",
+        "用海苔包裹的三角形米饭小吃。",
+        "用海苔包裹的三角形米飯點心。"
+      ],
+      "prompts": [
+        "Which Korean sign labels triangular gimbap?",
+        "三角キンパを示す韓国語の表示はどれですか？",
+        "哪个韩语标牌写着三角紫菜包饭？",
+        "哪個韓語標牌寫著三角紫菜飯糰？"
+      ],
+      "corrections": [],
+      "notes": "Target visible on shelf banner. Old prices/promotions are photographic context, not current advice. English ingredient labels do not directly translate target. Product branding and package artwork require final review."
+    }
+  ],
+  "held": [
+    {
+      "pageID": 92985202,
+      "reason": "Main shop phrase less relevant; CCTV notice too small; English interior translation would leak that target."
+    },
+    {
+      "pageID": 37142313,
+      "reason": "People and cartoon artwork; multiple rights and poor target suitability."
+    },
+    {
+      "pageID": 103847155,
+      "reason": "No reliable OCR target; distant sign not suitable for learning."
+    },
+    {
+      "pageID": 31426189,
+      "reason": "Korean warning is readable but English and Chinese reveal the answer; do not crop or silently alter quiz policy."
+    },
+    {
+      "pageID": 156293371,
+      "reason": "National park name is accompanied by exact English name; held for answer-leak and place-specific learning review."
+    },
+    {
+      "pageID": 65536183,
+      "reason": "Station name includes English and Japanese; held for answer-leak and target suitability review."
+    },
+    {
+      "pageID": 56912998,
+      "reason": "Distant road directions with several possible targets, visible plates and transliterations; legibility and privacy review needed."
+    }
+  ]
+}
